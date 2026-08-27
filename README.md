@@ -28,28 +28,45 @@ daily GitHub Actions agent that curates the Industry Pulse feed.
 
 ---
 
-## ⚠️ One setup step: turn on real email
+## Email delivery
 
-The contact form is wired to send a genuine email to **contact@r2dw.com**, but it needs
-a form-relay key first. Until you add one, the form refuses to pretend it worked — it
-shows an error and offers a `mailto:` fallback.
+The contact form posts to **FormSubmit** — the same relay already used on the
+article pages (MDM-AI-Strategy, Data-Engineering), so the whole R2 estate sends
+through one service to `contact@r2dw.com`. FormSubmit also auto-replies to the
+sender with the `AUTORESPONSE` text in `assets/js/site.js`.
 
-1. Go to **<https://web3forms.com>**, enter `contact@r2dw.com`, click **Create Access Key**.
-   The key arrives by email within a minute. (Free tier: 250 submissions/month.)
-2. Open `assets/js/site.js` and replace the placeholder near the top:
+```js
+provider: 'formsubmit',
+formsubmit: { endpoint: 'https://formsubmit.co/ajax/contact@r2dw.com' },
+```
 
-   ```js
-   var CONTACT = {
-     provider: 'web3forms',
-     accessKey: 'REPLACE_WITH_YOUR_WEB3FORMS_ACCESS_KEY',   // <-- paste it here
-     ...
-   ```
+Payload matches the article-page convention: `_subject`, `_template: 'table'`,
+`_autoresponse`, `_captcha: 'false'`, `_honey`.
 
-3. Commit and push. That is the whole change.
+FormSubmit activates an address on its **first** submission by mailing a one-time
+confirmation link. `contact@r2dw.com` was activated for the article pages, so this
+endpoint is already live.
 
-**Prefer Formspree?** Create a form pointing at `contact@r2dw.com`, then set
-`provider: 'formspree'` and put the full `https://formspree.io/f/xxxxxxxx` URL in
-`endpoint`. The rest of the code handles both.
+### Switching providers
+
+Two standbys stay wired up — change `provider` in `assets/js/site.js`:
+
+| Provider | Ready? |
+|---|---|
+| `formsubmit` | **active** |
+| `web3forms` | key provisioned for contact@r2dw.com |
+| `formspree` | fill in `formspree.endpoint` first |
+
+### A gotcha worth keeping
+
+Providers disagree on the type of `success`: Web3Forms returns a boolean, FormSubmit
+returns the **string** `"true"` / `"false"`. A naive `json.success !== false` check
+therefore treats a FormSubmit *failure* as a success and shows the visitor a green
+toast for mail that never left. `declaredFailure()` normalises both shapes — keep it
+that way if you add another provider.
+
+Note also that an accepted submission is not proof of delivery. If mail stops arriving,
+check the mailbox itself before suspecting the form.
 
 Why a relay at all: GitHub Pages serves static files only — there is no server-side
 process that could open an SMTP connection. A form relay is the standard way to send

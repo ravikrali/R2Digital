@@ -6,28 +6,45 @@
   'use strict';
 
   /* ------------------------------------------------------------------ *
-   * EMAIL DELIVERY CONFIG  <-- the one thing you must fill in.
+   * EMAIL DELIVERY CONFIG
    *
-   * provider 'web3forms' (default)
-   *   1. Go to https://web3forms.com, enter contact@r2dw.com, and click
-   *      "Create Access Key". The key arrives by email in a few seconds.
-   *   2. Paste it into accessKey below and redeploy.
-   *   Free tier: 250 submissions/month. Mail is delivered to contact@r2dw.com.
+   * ACTIVE: 'formsubmit' - the same relay already used on the article pages
+   * (MDM-AI-Strategy, Data-Engineering), so the whole R2 estate sends through
+   * one service to contact@r2dw.com. FormSubmit also auto-replies to the
+   * sender with the AUTORESPONSE text below.
    *
-   * provider 'formspree'
-   *   Create a form at https://formspree.io pointing at contact@r2dw.com and
-   *   put the full endpoint (https://formspree.io/f/xxxxxxxx) in endpoint.
+   * NOTE: FormSubmit activates an address on its FIRST submission by mailing a
+   * one-time confirmation link. contact@r2dw.com was activated for the article
+   * pages, so this endpoint is already live.
    *
-   * Until a key is set, the form refuses to pretend it sent anything: it
-   * shows an error and offers a mailto fallback instead.
+   * Two standby providers are kept wired up. To switch, change `provider`:
+   *   'web3forms' - key already provisioned for contact@r2dw.com
+   *   'formspree' - fill in formspree.endpoint first
    * ------------------------------------------------------------------ */
   var CONTACT = {
-    provider: 'web3forms',
-    accessKey: '6294bbe8-0ac0-43f5-b390-e6fd5e69a088',
-    endpoint: 'https://api.web3forms.com/submit',
+    provider: 'formsubmit',
+
+    formsubmit: { endpoint: 'https://formsubmit.co/ajax/contact@r2dw.com' },
+    web3forms: {
+      endpoint: 'https://api.web3forms.com/submit',
+      accessKey: '6294bbe8-0ac0-43f5-b390-e6fd5e69a088'
+    },
+    formspree: { endpoint: '' },
+
     to: 'contact@r2dw.com',
     subject: 'R2DW.com — Free consultation request'
   };
+
+  /* Confirmation FormSubmit mails back to whoever submitted the form. */
+  var AUTORESPONSE =
+    'Hi,\n\n' +
+    'Thank you for reaching out to R2 Digital. We have received your consultation ' +
+    'request and will get back to you at the earliest — typically within two ' +
+    'business days.\n\n' +
+    'In the meantime, feel free to reply to this email with anything else you would ' +
+    'like us to review ahead of the session.\n\n' +
+    'Warm regards,\n' +
+    'R2 Digital · Data & AI Advisory';
 
   var MAX_WORDS = 500;
   var TOAST_MS = 10000;
@@ -234,28 +251,49 @@
   }
 
   function buildPayload(data) {
+    var name = data.name || '(not provided)';
+    var company = data.company || '(not provided)';
+
+    if (CONTACT.provider === 'formsubmit') {
+      return {
+        url: CONTACT.formsubmit.endpoint,
+        body: {
+          name: name,
+          email: data.email,
+          company: company,
+          message: data.message,
+          _subject: CONTACT.subject,
+          _template: 'table',
+          _autoresponse: AUTORESPONSE,
+          _captcha: 'false',
+          _honey: ''            // bots fill this; humans never see it
+        }
+      };
+    }
+
     if (CONTACT.provider === 'formspree') {
       return {
-        url: CONTACT.endpoint,
+        url: CONTACT.formspree.endpoint,
         body: {
-          name: data.name || '(not provided)',
+          name: name,
           email: data.email,
-          company: data.company || '(not provided)',
+          company: company,
           message: data.message,
           _subject: CONTACT.subject
         }
       };
     }
+
     // web3forms
     return {
-      url: CONTACT.endpoint,
+      url: CONTACT.web3forms.endpoint,
       body: {
-        access_key: CONTACT.accessKey,
+        access_key: CONTACT.web3forms.accessKey,
         subject: CONTACT.subject,
         from_name: 'R2DW.com website',
-        name: data.name || '(not provided)',
+        name: name,
         email: data.email,
-        company: data.company || '(not provided)',
+        company: company,
         message: data.message,
         replyto: data.email,
         botcheck: ''
@@ -264,12 +302,23 @@
   }
 
   function keyConfigured() {
-    if (CONTACT.provider === 'formspree') {
-      return /^https:\/\/formspree\.io\/f\/\w+/.test(CONTACT.endpoint);
+    if (CONTACT.provider === 'formsubmit') {
+      return /^https:\/\/formsubmit\.co\/ajax\/.+/.test(CONTACT.formsubmit.endpoint);
     }
-    return !!CONTACT.accessKey &&
-           CONTACT.accessKey.indexOf('REPLACE_WITH') !== 0 &&
-           CONTACT.accessKey.length > 12;
+    if (CONTACT.provider === 'formspree') {
+      return /^https:\/\/formspree\.io\/f\/\w+/.test(CONTACT.formspree.endpoint);
+    }
+    var k = CONTACT.web3forms.accessKey;
+    return !!k && k.indexOf('REPLACE_WITH') !== 0 && k.length > 12;
+  }
+
+  /* Providers disagree on the type of `success`: Web3Forms returns a boolean,
+     FormSubmit returns the STRING "true"/"false". Normalise before trusting it,
+     otherwise the string "false" passes a `!== false` test and a failed send
+     gets reported to the visitor as a success. */
+  function declaredFailure(json) {
+    if (!json) return false;
+    return json.success === false || json.success === 'false';
   }
 
   if (form) {
@@ -330,7 +379,8 @@
             .then(function (json) { return { ok: res.ok, json: json }; });
         })
         .then(function (r) {
-          var ok = r.ok && (r.json.success !== false) && !r.json.errors;
+          var ok = r.ok && !declaredFailure(r.json) &&
+                   !(r.json && r.json.errors);
           if (!ok) {
             throw new Error((r.json && (r.json.message ||
               (r.json.errors && r.json.errors[0] && r.json.errors[0].message))) ||
