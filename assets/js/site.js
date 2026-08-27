@@ -23,7 +23,7 @@
    * ------------------------------------------------------------------ */
   var CONTACT = {
     provider: 'web3forms',
-    accessKey: 'REPLACE_WITH_YOUR_WEB3FORMS_ACCESS_KEY',
+    accessKey: '6294bbe8-0ac0-43f5-b390-e6fd5e69a088',
     endpoint: 'https://api.web3forms.com/submit',
     to: 'contact@r2dw.com',
     subject: 'R2DW.com — Free consultation request'
