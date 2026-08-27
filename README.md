@@ -57,6 +57,42 @@ real mail from a static site without standing up a backend.
 
 ---
 
+## Replying as contact@r2dw.com
+
+`contact@r2dw.com` is a **Namecheap Private Email** mailbox (`MX -> mx1/mx2.privateemail.com`),
+so it has real SMTP credentials. Form submissions land there directly.
+
+If you read that mail in Gmail, replies go out as your Gmail address unless you add a
+send-as identity. **Gmail -> Settings -> Accounts and Import -> Send mail as -> Add
+another email address:**
+
+| Field | Value |
+|---|---|
+| Name | `R2 Digital` |
+| Email | `contact@r2dw.com` |
+| Treat as an alias | **uncheck** |
+| SMTP Server | `mail.privateemail.com` |
+| Port | `465` (SSL) or `587` (TLS) |
+| Username | `contact@r2dw.com` (full address) |
+| Password | Private Email mailbox password |
+
+Confirm with the code Gmail sends to the mailbox, then set **"When replying to a
+message: Reply from the same address the message was sent to"** — anything arriving at
+`contact@r2dw.com` is then answered as `contact@r2dw.com` automatically.
+
+The domain's SPF record (`include:spf.privateemail.com`) already authorises Private
+Email to send on its behalf, so these replies authenticate correctly.
+
+To use a mail client instead: IMAP `mail.privateemail.com` port `993` (SSL), SMTP
+`mail.privateemail.com` port `465` (SSL).
+
+**Note:** Web3Forms reports `success: true` once it accepts a submission — that is not
+proof of final delivery. If mail does not arrive, confirm the `contact@r2dw.com` mailbox
+actually exists in the Namecheap Private Email subscription (the MX records only prove
+the domain is provisioned, not that the mailbox was created).
+
+---
+
 ## The daily Industry Pulse agent
 
 `scripts/fetch_news.py` sweeps 44 feeds — research labs (Google Research, DeepMind,
