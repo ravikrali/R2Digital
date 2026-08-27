@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R2 — Official Logo Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0B3041;--rust:#C04F15;--bg:#EEF0F4;--dark:#0B1A22;
+    --fd:'Space Grotesk',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--fb);background:#F1F4F9;color:#1a2540;line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:var(--fd);letter-spacing:-.02em}
+  .eyebrow{font-family:var(--fd);font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--rust)}
+  .hero{background:var(--dark);color:#fff;padding:0;position:relative;overflow:hidden}
+  .hero-in{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:20px}
+  .hero-txt{padding:56px 0 56px 28px}
+  .hero h1{font-size:clamp(28px,4vw,44px);font-weight:700;margin:12px 0 12px}
+  .hero p{max-width:520px;color:#AEB6C8;font-size:16px}
+  .hero-logo{display:flex;align-items:center;justify-content:center;padding:30px}
+  .hero-logo svg{width:100%;max-width:420px;height:auto;border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+  section{padding:46px 0}
+  .sec-head{max-width:780px;margin-bottom:26px}
+  .sec-head h2{font-size:clamp(21px,2.8vw,29px);font-weight:700;margin:10px 0 8px;color:#122444}
+  .sec-head p{color:#54607a;font-size:15.5px}
+  .divider{height:1px;background:#DFE4EE}
+  .grid{display:grid;gap:20px}
+  .g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}
+  .card{border:1px solid #E1E6F0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+  .stage{height:170px;display:flex;align-items:center;justify-content:center;padding:22px}
+  .stage.g{background:var(--bg)}.stage.d{background:var(--dark)}.stage.w{background:#fff}
+  .cap{padding:12px 16px 15px;border-top:1px solid #EEF1F7}
+  .cap h3{font-size:14.5px;color:#122444}.cap p{font-size:12px;color:#5a6479;margin-top:2px}
+  .swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .sw{border:1px solid #E1E6F0;border-radius:14px;overflow:hidden}
+  .sw .chip{height:78px}.sw .m{padding:10px 12px}
+  .sw .m b{font-family:var(--fd);font-size:13px;color:#122444;display:block}
+  .sw .m span{font-family:var(--fd);font-size:11px;color:#8a92a6}
+  .fav{display:flex;align-items:flex-end;gap:24px;padding:26px;background:var(--bg);border-radius:14px}
+  .fav figure{display:flex;flex-direction:column;align-items:center;gap:8px}
+  .fav figcaption{font-size:11px;color:#8a92a6;font-family:var(--fd)}
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .rule{border:1px solid #E1E6F0;border-radius:14px;padding:18px 20px;background:#fff}
+  .rule .h{font-family:var(--fd);font-weight:600;font-size:13px;letter-spacing:.04em;margin-bottom:10px}
+  .rule.do .h{color:#1a7f5a}.rule.dont .h{color:#b23b2e}
+  .rule ul{list-style:none;font-size:14px;color:#3f4a63}
+  .rule li{padding:5px 0 5px 22px;position:relative}
+  .rule.do li::before{content:"✓";position:absolute;left:0;color:#1a7f5a;font-weight:700}
+  .rule.dont li::before{content:"✕";position:absolute;left:0;color:#b23b2e;font-weight:700}
+  .note{font-size:13px;color:#8a92a6;margin-top:14px}
+  .files{font-family:var(--fd);font-size:13px;color:#3f4a63;background:#fff;border:1px solid #E1E6F0;border-radius:14px;padding:16px 20px}
+  .files code{background:#EEF0F4;padding:2px 7px;border-radius:6px;font-size:12px}
+  footer{background:var(--dark);color:#AEB6C8;padding:38px 0;text-align:center}
+  footer h3{color:#fff;font-size:20px;margin-bottom:8px}
+  footer p{font-size:14px;max-width:600px;margin:0 auto}
+  @media(max-width:860px){.hero-in{grid-template-columns:1fr}.hero-txt{padding:40px 28px 10px}.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.g2,.rules,.swatches{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<!-- Shared logo symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="og" cx="50%" cy="50%" r="71%">
+    <stop offset="0%" stop-color="#FFFFFF"/><stop offset="16%" stop-color="#D6DDE0"/>
+    <stop offset="42%" stop-color="#9EADB4"/><stop offset="72%" stop-color="#506E7B"/>
+    <stop offset="100%" stop-color="#0B3041"/>
+  </radialGradient>
+  <radialGradient id="og-breath" cx="50%" cy="50%" r="71%">
+    <stop offset="0%" stop-color="#FFFFFF"/><stop offset="16%" stop-color="#D6DDE0"/>
+    <stop offset="42%" stop-color="#9EADB4"/><stop offset="72%" stop-color="#506E7B"/>
+    <stop offset="100%" stop-color="#0B3041"/>
+    <animate attributeName="r" values="62%;84%;62%" keyTimes="0;0.5;1" dur="7s"
+      calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" repeatCount="indefinite"/>
+  </radialGradient>
+  <symbol id="badge" viewBox="0 0 640 480">
+    <rect x="4" width="632" height="480" rx="32" fill="url(#og)"/>
+    <rect class="breath" x="4" width="632" height="480" rx="32" fill="url(#og-breath)"/>
+    <clipPath id="badge-clip"><rect x="4" width="632" height="480" rx="32"/></clipPath>
+    <circle cx="320" cy="240" r="150" fill="#FFFFFF"/>
+    <circle cx="320" cy="240" r="75" fill="#C04F15"/>
+    <g clip-path="url(#badge-clip)" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="square">
+      <path d="M-30 508L655 -19"/><path d="M-30 515L655 -12"/><path d="M-30 522L655 -5"/>
+    </g>
+    <g class="sat" fill="#C04F15"><circle cx="214" cy="134" r="15"/><circle cx="426" cy="346" r="15"/></g>
+  </symbol>
+  <symbol id="sq" viewBox="0 0 480 480">
+    <clipPath id="sqc"><rect width="480" height="480" rx="96"/></clipPath>
+    <g clip-path="url(#sqc)">
+      <rect width="480" height="480" fill="url(#og)"/>
+      <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="square" opacity=".9"><path d="M-8 486L486 -8"/><path d="M-2 492L492 -2"/><path d="M4 498L498 4"/></g>
+      <circle cx="240" cy="240" r="150" fill="#FFFFFF"/><circle cx="240" cy="240" r="75" fill="#C04F15"/>
+      <g fill="#C04F15"><circle cx="134" cy="134" r="15"/><circle cx="346" cy="346" r="15"/></g>
+    </g>
+  </symbol>
+  <style>
+    .sat{transform-box:view-box;transform-origin:320px 240px;animation:orbit 16s linear infinite}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){.sat{animation:none}.breath{display:none}}
+  </style>
+</defs></svg>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <div class="eyebrow" style="color:#E0703A">R2 · Official Logo</div>
+      <h1>This is the R2 mark</h1>
+      <p>Your orbital logomark, adopted as the official identity: a white ring and orange intelligence core, three signal paths, and two satellites orbiting the network. The palette below is derived from it, so everything downstream stays perfectly on-brand.</p>
+    </div>
+    <div class="hero-logo">
+      <svg viewBox="0 0 640 480"><use href="#badge" width="640" height="480"/></svg>
+    </div>
+  </div>
+</header>
+
+<!-- VARIANTS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">01 · Variants</div>
+      <h2>The core asset set</h2>
+      <p>The animated logomark is the hero; the rest are production files for every place the logo shows up. All are vector SVG.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card"><div class="stage g"><svg width="150" viewBox="0 0 640 480"><use href="#badge" width="640" height="480"/></svg></div><div class="cap"><h3>Animated logomark</h3><p>Satellites orbit (16s). Hero / web.</p></div></div>
+      <div class="card"><div class="stage g"><svg width="150" viewBox="0 0 480 480"><use href="#sq" width="480" height="480"/></svg></div><div class="cap"><h3>Square app icon</h3><p>iOS/Android, avatars.</p></div></div>
+      <div class="card"><div class="stage d"><svg width="150" viewBox="0 0 480 480"><use href="#sq" width="480" height="480"/></svg></div><div class="cap"><h3>On dark</h3><p>Self-contained — sits on any bg.</p></div></div>
+      <div class="card"><div class="stage w"><svg width="360" viewBox="0 0 960 320">
+        <g transform="translate(0,40)"><svg x="0" y="0" width="240" height="240" viewBox="0 0 480 480"><use href="#sq" width="480" height="480"/></svg></g>
+        <text x="290" y="150" font-size="88" font-weight="700" fill="#0B3041" style="font-family:'Space Grotesk'">R2 Digital</text>
+        <text x="294" y="196" font-size="24" font-weight="500" letter-spacing="5" fill="#C04F15" style="font-family:'Space Grotesk'">AI · DATA · ARCHITECTURE</text>
+      </svg></div><div class="cap"><h3>Horizontal lockup</h3><p>Headers, footers, signatures.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAVICON -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">02 · Scaling</div><h2>Holds up small</h2><p>A simplified favicon (ring + core + two nodes) stays crisp in a browser tab.</p></div>
+    <div class="fav">
+      <figure><svg width="72" height="72" viewBox="0 0 480 480"><use href="#sq" width="480" height="480"/></svg><figcaption>72px</figcaption></figure>
+      <figure><svg width="48" height="48" viewBox="0 0 480 480"><use href="#sq" width="480" height="480"/></svg><figcaption>48px</figcaption></figure>
+      <figure><svg width="32" height="32" viewBox="0 0 480 480"><use href="#sq" width="480" height="480"/></svg><figcaption>32px</figcaption></figure>
+      <figure><svg width="20" height="20" viewBox="0 0 480 480"><use href="#sq" width="480" height="480"/></svg><figcaption>16px</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- PALETTE -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">03 · Palette (derived from the logo)</div><h2>The R2 core colors</h2>
+      <p>Pulled straight from the mark so brand and logo never drift. This refines Option D slightly: the ink is the logo's deep teal-navy (<b>#0B3041</b>) and the accent is the logo's orange (<b>#C04F15</b>).</p></div>
+    <div class="swatches">
+      <div class="sw"><div class="chip" style="background:#0B3041"></div><div class="m"><b>Ink</b><span>#0B3041</span></div></div>
+      <div class="sw"><div class="chip" style="background:#C04F15"></div><div class="m"><b>Signal Orange</b><span>#C04F15</span></div></div>
+      <div class="sw"><div class="chip" style="background:#506E7B"></div><div class="m"><b>Steel</b><span>#506E7B</span></div></div>
+      <div class="sw"><div class="chip" style="background:#9EADB4"></div><div class="m"><b>Mist</b><span>#9EADB4</span></div></div>
+      <div class="sw"><div class="chip" style="background:#EEF0F4;border-bottom:1px solid #E1E6F0"></div><div class="m"><b>Surface</b><span>#EEF0F4</span></div></div>
+    </div>
+    <p class="note">For dark mode the accent brightens to <b>#E0703A</b> so it stays vivid on the deep ink. I'll formalize the full token set (with tints/shades and states) in the design system.</p>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<!-- USAGE -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">04 · Usage</div><h2>Keep it consistent</h2></div>
+    <div class="rules">
+      <div class="rule do"><div class="h">DO</div><ul>
+        <li>Give it clear space of at least half the ring's diameter on all sides.</li>
+        <li>Use the square icon for avatars &amp; app tiles; the full badge for hero moments.</li>
+        <li>Keep the orange core and orange satellites as the only accent.</li>
+        <li>Place on plain light, plain dark, or muted photography.</li>
+      </ul></div>
+      <div class="rule dont"><div class="h">DON'T</div><ul>
+        <li>Recolor the core or satellites to non-brand colors.</li>
+        <li>Stretch, skew, or rotate the badge (the satellites already move).</li>
+        <li>Add shadows/outlines to the mark, or place on busy backgrounds.</li>
+        <li>Re-space or re-type the wordmark — use the supplied lockup.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">05 · Files delivered</div><h2>Saved to your folder</h2></div>
+    <div class="files">
+      <div style="margin-bottom:6px"><code>brand/logo/R2-logomark-animated.svg</code> — hero, animated orbit</div>
+      <div style="margin-bottom:6px"><code>brand/logo/R2-logomark-static.svg</code> — non-animated 640×480 badge</div>
+      <div style="margin-bottom:6px"><code>brand/logo/R2-icon-square.svg</code> — square app icon / avatar</div>
+      <div style="margin-bottom:6px"><code>brand/logo/R2-lockup-horizontal.svg</code> — icon + “R2 Digital” wordmark</div>
+      <div><code>brand/logo/R2-favicon.svg</code> — simplified 64px favicon</div>
+    </div>
+    <p class="note">Wordmark text in the lockup currently uses the Space Grotesk web font; for print/handoff I can export a version with the letters converted to outlines so it renders with no font installed.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h3>Logo locked — ready for the system</h3>
+    <p>Next I'll build the full R2 design system on this mark and palette: color tokens, typography, spacing, components, and light/dark themes — the engine for the website, decks, PDFs, and app UI.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+# https://www.r2dw.com/robots.txt
+User-agent: *
+Allow: /
+Disallow: /scripts/
+
+Sitemap: https://www.r2dw.com/sitemap.xml

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1050" role="img" aria-labelledby="r2t r2d">
+  <title id="r2t">R2 Digital</title>
+  <desc id="r2d">R2 Digital logo: the R2 Digital wordmark in dark navy on a navy badge with a soft radial highlight.</desc>
+  <defs>
+    <radialGradient id="r2glow" cx="50%" cy="46%" r="66%">
+      <stop offset="0%"   stop-color="#FFFFFF"/>
+      <stop offset="16%"  stop-color="#EAEFF5"/>
+      <stop offset="34%"  stop-color="#BFCDDC"/>
+      <stop offset="54%"  stop-color="#7E97B2"/>
+      <stop offset="76%"  stop-color="#2C4E74"/>
+      <stop offset="100%" stop-color="#04264A"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="1050" rx="58" fill="url(#r2glow)"/>
+  <g fill="#052A5E" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="700" y="565" font-size="248" letter-spacing="-4">R2</text>
+    <text x="700" y="700" font-size="108" letter-spacing="-1">Digital</text>
+  </g>
+</svg>

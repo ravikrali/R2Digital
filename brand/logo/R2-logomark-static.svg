@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="t d">
+  <title id="t">R2 Digital logomark</title>
+  <desc id="d">Static version: two orange signal nodes on a white ring around an orange intelligence core crossed by three diagonal signal paths.</desc>
+  <defs>
+    <radialGradient id="r2-outer" cx="50%" cy="50%" r="71%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="16%" stop-color="#D3DBE4"/>
+      <stop offset="42%" stop-color="#9BACBD"/><stop offset="72%" stop-color="#47698A"/><stop offset="100%" stop-color="#002346"/>
+    </radialGradient>
+    <clipPath id="r2-box"><rect x="4" width="632" height="480" rx="32"/></clipPath>
+  </defs>
+  <rect x="4" width="632" height="480" rx="32" fill="url(#r2-outer)"/>
+  <circle cx="320" cy="240" r="150" fill="#FFFFFF"/>
+  <circle cx="320" cy="240" r="75" fill="#A64312"/>
+  <g clip-path="url(#r2-box)" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="square">
+    <path d="M-30 508L655 -19"/>
+    <path d="M-30 515L655 -12"/>
+    <path d="M-30 522L655 -5"/>
+  </g>
+  <g fill="#A64312"><circle cx="214" cy="134" r="15"/><circle cx="426" cy="346" r="15"/></g>
+</svg>

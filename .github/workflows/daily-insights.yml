@@ -1,0 +1,80 @@
+name: Daily Industry Insights
+
+# Sweeps ~44 research-lab, major-vendor and top-tier publisher feeds, ranks the
+# results for enterprise Data & AI relevance, and appends the top 10 to
+# data/articles.csv (regenerating data/articles.json, which the site reads).
+#
+# GitHub cron is UTC-only and DST-blind, so this fires at BOTH 12:00 and 13:00
+# UTC. The --gate-et-8am flag lets exactly one of them through: the one where
+# the local hour in America/New_York is 08. That gives a true 8:00 AM ET run
+# every day, summer and winter.
+
+on:
+  schedule:
+    - cron: '0 12 * * *'   # 08:00 America/New_York while EDT is in force
+    - cron: '0 13 * * *'   # 08:00 America/New_York while EST is in force
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'How many articles to keep this run'
+        required: false
+        default: '10'
+      gate:
+        description: 'Only run if it is 8 AM in New York'
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: daily-insights
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run the insights agent
+        env:
+          IS_SCHEDULED: ${{ github.event_name == 'schedule' }}
+          WANT_GATE: ${{ github.event.inputs.gate }}
+          COUNT: ${{ github.event.inputs.count || '10' }}
+        run: |
+          GATE=""
+          if [ "$IS_SCHEDULED" = "true" ] || [ "$WANT_GATE" = "true" ]; then
+            GATE="--gate-et-8am"
+          fi
+          echo "Running with count=$COUNT gate='${GATE:-none}'"
+          python scripts/fetch_news.py --seed "$COUNT" $GATE
+
+      - name: Refresh sitemap lastmod
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          sed -i -E "s#<lastmod>[0-9]{4}-[0-9]{2}-[0-9]{2}</lastmod>#<lastmod>${TODAY}</lastmod>#g" sitemap.xml
+
+      - name: Commit any new articles
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No new articles today - nothing to commit."
+            exit 0
+          fi
+          TODAY=$(date -u +%Y-%m-%d)
+          ADDED=$(awk -F, -v d="$TODAY" '$1 == d { n++ } END { print n + 0 }' data/articles.csv)
+          TOTAL=$(( $(wc -l < data/articles.csv) - 1 ))
+          git config user.name  "R2 Digital Insights Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ sitemap.xml
+          git commit -m "Industry Pulse ${TODAY}: +${ADDED} article(s), ${TOTAL} tracked"
+          git push

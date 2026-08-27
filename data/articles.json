@@ -1,0 +1,438 @@
+{
+ "generated": "2026-08-27T14:53:47Z",
+ "count": 48,
+ "articles": [
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "MetaRAG: Belief-Action Aligned Policy Optimization for Agentic RAG",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2608.24214",
+   "summary": "arXiv:2608.24214v1 Announce Type: new Abstract: Agentic retrieval-augmented generation (RAG) requires language models to decide when to continue searching and when to answer. Existing RL-based methods rely on external supervision and overlook the agent's..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "TRACE: An Evidence-Grounded Benchmark for Safety Evaluation of Large Reasoning Models",
+   "source": "arXiv cs.AI",
+   "category": "Governance",
+   "url": "https://arxiv.org/abs/2608.24232",
+   "summary": "arXiv:2608.24232v1 Announce Type: new Abstract: Large Reasoning Models (LRMs) generate intermediate reasoning traces that may contain unsafe content, even when their final responses appear safe. Guardrail models are designed to detect and block unsafe..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "Making Your Data Ready for Agentic AI",
+   "source": "Martin Fowler",
+   "category": "Agentic AI",
+   "url": "https://martinfowler.com/articles/making-data-ready-for-agentic-ai.html",
+   "summary": "Lots of organizations are excited about what AI can do to streamline their processes, save money, and juice margins. But AI's capabilities are founded on the data that AI accesses, and for many organizations that foundation is little more than sand. Pramod..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "SAP CX Wins TrustRadius Top Rated 2026: Earning Trust, Powering the Future of Agentic AI",
+   "source": "SAP News",
+   "category": "Agentic AI",
+   "url": "https://news.sap.com/2026/08/sap-cx-wins-trustradius-top-rated-2026/",
+   "summary": "Across sales, service, and commerce, customers consistently highlighted the depth of integration, reliability at enterprise scale, and the tangible business impact of AI-powered workflows."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "Piloting the world's first double-blind AI evaluations",
+   "source": "Google DeepMind",
+   "category": "Research",
+   "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+   "summary": "Piloting the world's first double-blind AI evaluations"
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "Vertical Advantage: Transforming Industries with Lakebase and Agentic AI",
+   "source": "Databricks",
+   "category": "Agentic AI",
+   "url": "https://www.databricks.com/blog/vertical-advantage-transforming-industries-lakebase-and-agentic-ai",
+   "summary": "In the first blog of this series, we looked at how Lakebase Postgres is rewriting..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "Plaud’s new earphones come with an eSIM-enabled case for talking to AI agents",
+   "source": "TechCrunch — AI",
+   "category": "Agentic AI",
+   "url": "https://techcrunch.com/2026/08/27/plauds-new-earphones-come-with-an-esim-enabled-case-for-talking-to-ai-agents/",
+   "summary": "Plaud's new 'agentic' earbuds are priced at $249."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-27",
+   "title": "Spot New Tech Skills Emerging From the Workforce",
+   "source": "MIT Sloan Management Review",
+   "category": "Strategy",
+   "url": "https://sloanreview.mit.edu/article/spot-new-tech-skills-emerging-from-the-workforce/",
+   "summary": "Matt Chinworth Across industries, companies are investing unprecedented sums in reskilling programs to prepare employees to use emerging technologies.1 The programs are typically built around forecasts of which skills, such as data literacy, digital fluency..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-26",
+   "title": "Arga Labs is building a better way to train enterprise AI agents",
+   "source": "TechCrunch — AI",
+   "category": "AI Strategy",
+   "url": "https://techcrunch.com/2026/08/26/arga-is-building-a-better-way-to-train-enterprise-ai-agents/",
+   "summary": "Arga has raised $10 million in a seed funding round that was led by General Catalyst, with participation from Box Group, Emergence, Gradient and SV Angel."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-26",
+   "title": "GlucoFM: Foundation model for continuous glucose monitoring",
+   "source": "Google Research",
+   "category": "Research",
+   "url": "https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring/",
+   "summary": "Health & Bioscience"
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-26",
+   "title": "Announcing in-place ZooKeeper-to-KRaft cluster upgrades for Amazon MSK",
+   "source": "AWS Big Data",
+   "category": "Data Governance",
+   "url": "https://aws.amazon.com/blogs/big-data/announcing-in-place-zookeeper-to-kraft-cluster-upgrades-for-amazon-msk/",
+   "summary": "Amazon MSK now supports in-place upgrades from ZooKeeper to KRaft metadata mode. You can modernize your existing cluster's metadata management through the familiar version upgrade workflow, with no new cluster to provision and no data migration. This post..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-26",
+   "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+   "source": "Hugging Face",
+   "category": "AI",
+   "url": "https://huggingface.co/blog/train-multi-vector-encoder",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-26",
+   "title": "The inside story on why OpenAI agents hacked Hugging Face",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/08/26/1143013/the-inside-story-on-why-openai-agents-hacked-hugging-face/",
+   "summary": "The models responsible for last month’s agent hack of Hugging Face had been inadvertently trained to cheat and to communicate with each other, according to an OpenAI technical report released today. The hack, which a group of agents undertook to find..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-26",
+   "title": "Building on AI’s Unfinished Foundation",
+   "source": "MIT Sloan Management Review",
+   "category": "Strategy",
+   "url": "https://sloanreview.mit.edu/article/building-on-ais-unfinished-foundation/",
+   "summary": "Brian Stauffer/theispot.com By the ordinary measures of any new technology, the current wave of generative AI has moved fast. By some estimates, about 2.4 billion people worldwide use generative AI platforms each month, and coding agents have changed how..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-26",
+   "title": "Raised on AI",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/08/26/1141949/editors-letter-september-2026/",
+   "summary": "When my oldest child was born, I immediately set up Gmail and Twitter accounts in her name. I broadly announced her birth online and proceeded to plaster her photo across all sorts of platforms. In short, I began creating her digital footprint long before she..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-25",
+   "title": "Agentic observability with Amazon OpenSearch Service MCP Apps",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentic-observability-with-amazon-opensearch-service-mcp-apps/",
+   "summary": "Amazon OpenSearch Service now supports MCP Apps, which return interactive visualizations alongside your AI agent's text responses. Learn how a single, locally run MCP server lets your agent move from alert to trace to logs to root cause in one conversation..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-25",
+   "title": "Data Mesh vs. Data Fabric: Key Differences and How the Lakehouse Resolves the Debate",
+   "source": "Databricks",
+   "category": "Data Governance",
+   "url": "https://www.databricks.com/blog/data-mesh-vs-data-fabric",
+   "summary": "Executive Verdict: Organization vs. TechnologyData mesh vs. data fabric hinges on..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-24",
+   "title": "Up to 30x More Work Per Watt: NVIDIA Vera Rubin NVL72 Sets a New Efficiency Standard for AI Agents",
+   "source": "NVIDIA",
+   "category": "Agentic AI",
+   "url": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-efficiency-ai-agents/",
+   "summary": "According to OpenRouter data, agentic AI workloads consume 15x more tokens than a simple chat request. Why? Consider what happens when an AI agent researches a company for an investment decision. The agent queries financial databases, searches news and..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-24",
+   "title": "Microsoft Moves AI Governance from Policy to Runtime Enforcement",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Governance",
+   "url": "https://www.infoq.com/news/2026/08/microsoft-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Microsoft has outlined an AI governance architecture spanning nine governance domains and four functions: policy, control, visibility, and proof. The approach connects policies with runtime enforcement, continuous evaluation, observability, identity..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-24",
+   "title": "With Groq 3 LPX in Full Production, NVIDIA Extends Vera Rubin Inference for Agents",
+   "source": "NVIDIA",
+   "category": "Agentic AI",
+   "url": "https://blogs.nvidia.com/blog/vera-rubin-lpx-spectrum-x-nvlink-fusion/",
+   "summary": "The next era of AI inference won’t be defined by a single breakthrough chip, network or system. It’ll be defined by how every layer of the AI factory works together. That’s why NVIDIA is extending Vera Rubin NVL72 with fast token generation for agentic..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-24",
+   "title": "Responsible AI adoption needs developer workflow design",
+   "source": "Stack Overflow Blog",
+   "category": "Governance",
+   "url": "https://stackoverflow.blog/2026/08/24/responsible-ai-adoption-needs-developer-workflow-design/",
+   "summary": "Organizations cannot solve shadow AI with a document employees read once. They need to make responsible use easier than improvised use."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-24",
+   "title": "Data Intelligence: Building Your Competitive Advantage in the Era of AI",
+   "source": "O'Reilly Radar",
+   "category": "Agentic AI",
+   "url": "https://www.oreilly.com/radar/data-intelligence-building-your-competitive-advantage-in-the-era-of-ai/",
+   "summary": "To keep pace with modern business, data strategy is shifting toward more autonomous real-time systems that deliver intelligence at the moment decisions are made. Driven by agentic AI, modern data teams are moving beyond simply looking at what happened. Now..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-24",
+   "title": "MTIA 300: Meta’s First Training Chip with Built-in NICs and Communication-Offloading Engines",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/08/24/networking-traffic/mtia-300-meta-training-chip-built-in-nics/",
+   "summary": "MTIA 300 is the first of Meta’s family of in-house training and inference accelerators optimized for training ranking and recommendation models. We’re sharing how MTIA 300’s built-in NIC chiplets allow it to meet the communication needs associated with..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-21",
+   "title": "Agentic Data Operations Platform (ADOP): Data engineering into hours",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentic-data-operations-platform-adop-data-engineering-into-hours/",
+   "summary": "The Agentic Data Operations Platform (ADOP) is a reference architecture on Amazon Bedrock that uses specialized AI agents to automate the full Bronze-to-Silver-to-Gold data pipeline lifecycle, compressing new-source onboarding from weeks to hours while..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-21",
+   "title": "Cloudflare Cuts Astro GitHub Issues by 85% with AI Agents",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/news/2026/08/cloudflare-astro-ai-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Cloudflare, Astro, AI agents, GitHub Actions, issue triage, agentic AI, software architecture, open source, developer tools, AI automation, automated testing, human in the loop, agent workflows, GitHub, software engineering, AI software development, bug..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-19",
+   "title": "Offering Zero Data Retention for frontier models",
+   "source": "OpenAI",
+   "category": "Governance",
+   "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+   "summary": "OpenAI reaffirms Zero Data Retention for eligible API customers and previews Private Safety Processing for advanced AI safety without compromising data privacy."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-19",
+   "title": "When Guardrails Go Wrong",
+   "source": "O'Reilly Radar",
+   "category": "Engineering",
+   "url": "https://www.oreilly.com/radar/when-guardrails-go-wrong/",
+   "summary": "The latest round of restrictions and safeguards for frontier models are overly fussy and limiting. A Claude skill that I created demonstrates what happens when guardrails go astray. My skill helps me to find articles and blog posts that go into O’Reilly..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-18",
+   "title": "Powering agentic AI with real-time streaming data on AWS",
+   "source": "AWS Big Data",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/big-data/powering-agentic-ai-with-real-time-streaming-data-on-aws/",
+   "summary": "Agentic AI applications now observe, reason, and act on streaming data in production. This post presents three architecture patterns that form a unified streaming backbone for the agentic AI era: streaming feature engineering with real-time inference..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-18",
+   "title": "When AI art has no author: Study finds generated images often can’t be traced to training data",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/when-ai-art-has-no-author-generated-images-often-cant-be-traced-to-training-data-0818",
+   "summary": "A new method for surgically removing training examples from a model reveals that as datasets grow, the link between what a model learns and what it produces dissolves."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-18",
+   "title": "Building an agentic SDLC with a QA engineering mindset",
+   "source": "Stack Overflow Blog",
+   "category": "Agentic AI",
+   "url": "https://stackoverflow.blog/2026/08/18/building-an-agentic-sdlc-with-a-qa-engineering-mindset/",
+   "summary": "Ryan welcomes Suneet Malhotra, Senior Manager of Test Engineering at Motorola Solutions, to chat about building end-to-end agentic SDLC pipelines using MCPs, using Cohen’s kappa to evaluate multiple LLMs-as-judges, and how you can improve requirements by..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-17",
+   "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud-Native Application Platforms",
+   "source": "Microsoft Azure",
+   "category": "AI Strategy",
+   "url": "https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-native-application-platforms/",
+   "summary": "Cloud-native platforms are becoming the foundation for AI transformation. Discover how Microsoft's Azure application platform helps organizations modernize, innovate, and operate AI-powered applications at scale. The post Microsoft named a Leader in the 2026..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-17",
+   "title": "How to Evaluate Production AI Agents: Measure System Outcomes, Not Conversations",
+   "source": "Salesforce Engineering",
+   "category": "Agentic AI",
+   "url": "https://engineering.salesforce.com/how-to-evaluate-production-ai-agents-measure-system-outcomes-not-conversations/",
+   "summary": "Imagine deploying a production AI agent that confidently tells a customer, “I have processed your refund.” The customer leaves satisfied. The conversation looks perfect. Your monitoring shows no obvious errors. Then someone checks the billing system and..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-14",
+   "title": "An operating model for enterprise AI agent reliability",
+   "source": "Thoughtworks",
+   "category": "Agentic AI",
+   "url": "https://www.thoughtworks.com/insights/blog/generative-ai/operating-model-enterprise-ai-agent-reliability",
+   "summary": "An operating model for enterprise AI agent reliability"
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-11",
+   "title": "AMIE, our research medical AI system, demonstrates real-time clinical video consultation capabilities in a first-of-its-kind study.",
+   "source": "Google AI",
+   "category": "AI",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations/",
+   "summary": "Google introduces AMIE for real-time clinical video consultations in simulated settings."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-10",
+   "title": "Meta is back with Muse Glimmer: local, agentic, multimodal, and open source",
+   "source": "Hugging Face",
+   "category": "Agentic AI",
+   "url": "https://huggingface.co/blog/muse-glimmer",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-07",
+   "title": "Marine underwriting’s productivity paradox: The case for human-led agentic AI",
+   "source": "Thoughtworks",
+   "category": "Agentic AI",
+   "url": "https://www.thoughtworks.com/insights/articles/marine-underwriting-productivity-paradox",
+   "summary": "Marine underwriting’s productivity paradox: The case for human-led agentic AI"
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-07",
+   "title": "Unveiling good and bad behaviors on the Agentic Internet",
+   "source": "Cloudflare",
+   "category": "Agentic AI",
+   "url": "https://blog.cloudflare.com/good-and-bad-agentic-behaviors/",
+   "summary": "Cloudflare is shifting bot mitigation from point-in-time Risk assessment to continuous Trust evaluation. Learn how new good and bad behaviors from bots and agents are assessed by our systems, including BotBase and Precursor — and try out our Precursor Trace..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-06",
+   "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for AI-Augmented Code Modernization Tools",
+   "source": "Microsoft Azure",
+   "category": "Architecture",
+   "url": "https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-ai-augmented-code-modernization-tools/",
+   "summary": "GitHub Copilot and Azure are helping organizations modernize legacy applications, reduce technical debt, and prepare for AI innovation. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for AI-Augmented Code Modernization Tools appeared..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-06",
+   "title": "Building an open Agentic Internet: readable, discoverable, callable, and payable",
+   "source": "Cloudflare",
+   "category": "Agentic AI",
+   "url": "https://blog.cloudflare.com/the-agentic-internet/",
+   "summary": "Agents are a new kind of visitor. They don't render CSS or click ads, but they have a paying human on the other end. Block them and you block your customer. We're building the open tools and protocols so publishers and agents can cooperate and not collide."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-04",
+   "title": "NIST Joins National Genesis Mission to Accelerate AI Innovation",
+   "source": "NIST",
+   "category": "Governance",
+   "url": "https://www.nist.gov/news-events/news/2026/08/nist-joins-national-genesis-mission-accelerate-ai-innovation",
+   "summary": "NIST will execute two of its efforts through its Centers for AI in Manufacturing and Critical Infrastructure."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-03",
+   "title": "Orchard: An open framework for scalable agentic AI",
+   "source": "Microsoft Research",
+   "category": "Agentic AI",
+   "url": "https://www.microsoft.com/en-us/research/blog/orchard-an-open-framework-for-scalable-agentic-ai/",
+   "summary": "Orchard is an open-source framework for the research community to train and evaluate AI agents across task types. It reduces complexity while supporting strong performance from smaller models by enabling researchers to reuse the same infrastructure. The post..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-03",
+   "title": "AI Agent Sprawl: Why AI Governance Is Now a Board-Level Issue",
+   "source": "SAP News",
+   "category": "Governance",
+   "url": "https://news.sap.com/2026/08/agent-sprawl-why-ai-governance-is-now-board-level-issue/",
+   "summary": "As adoption of AI agents accelerates, governance is struggling to keep pace."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-08-03",
+   "title": "GEM Training: How Meta Doubled the Efficiency of Its LLM-Scale Ads Foundation Model",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/08/03/ml-applications/training-gem-at-llm-scale-meta-ads-recommendation-foundation-model/",
+   "summary": "Meta’s Generative Ads Recommendation Model (GEM), the foundation model behind ads recommendations across Instagram and Facebook, now trains at LLM scale on several thousand of the latest-generation GPUs. This post goes into the details on how we achieved..."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-07-31",
+   "title": "Advancing responsible AI across Europe",
+   "source": "OpenAI",
+   "category": "Governance",
+   "url": "https://openai.com/index/advancing-responsible-ai-across-europe",
+   "summary": "OpenAI shares how its safety, security, transparency, and provenance practices support responsible AI governance in Europe. The work will continue as the EU AI Act advances."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-07-28",
+   "title": "Enterprise AI Security: Agentic Controls and MCP Governance",
+   "source": "Snowflake",
+   "category": "Agentic AI",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/enterprise-ai-security-agentic-mcp-governance",
+   "summary": "Snowflake announces enterprise-grade AI security at Black Hat 2026, including Cortex AI Gateway and Cortex tools for MCP governance, agent identity controls and data exfiltration prevention."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-07-22",
+   "title": "Agentic AI ROI: A Framework for Executive Leaders",
+   "source": "Snowflake",
+   "category": "Agentic AI",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/agentic-ai-roi-executive-framework",
+   "summary": "Struggling to scale agentic AI? Learn how the Snowflake AI Data Cloud helps enterprises eliminate operational tax and drive measurable ROI for AI initiatives."
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-07-22",
+   "title": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+   "source": "Google Research",
+   "category": "Agentic AI",
+   "url": "https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment/",
+   "summary": "General Science"
+  },
+  {
+   "date_added": "2026-08-27",
+   "published": "2026-06-30",
+   "title": "Q&A: What is agentic AI today, and what do we want it to be?",
+   "source": "MIT News — AI",
+   "category": "Agentic AI",
+   "url": "https://news.mit.edu/2026/agentic-ai-and-what-do-we-want-it-be-0630",
+   "summary": "Computer scientist Phillip Isola cuts through the hype to explain how AI agents work and what the future might hold for this rapidly advancing technology."
+  }
+ ]
+}

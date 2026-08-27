@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="t d">
+  <title id="t">R2 Digital app icon</title>
+  <desc id="d">Square app-icon crop of the R2 logomark.</desc>
+  <defs>
+    <radialGradient id="r2-outer-sq" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="16%" stop-color="#D3DBE4"/>
+      <stop offset="42%" stop-color="#9BACBD"/>
+      <stop offset="72%" stop-color="#47698A"/>
+      <stop offset="100%" stop-color="#002346"/>
+    </radialGradient>
+    <clipPath id="r2-clip"><rect width="480" height="480" rx="96"/></clipPath>
+  </defs>
+  <g clip-path="url(#r2-clip)">
+    <rect width="480" height="480" fill="url(#r2-outer-sq)"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="square" opacity="0.9">
+      <path d="M-8 486L486 -8"/>
+      <path d="M-2 492L492 -2"/>
+      <path d="M4 498L498 4"/>
+    </g>
+    <circle cx="240" cy="240" r="150" fill="#FFFFFF"/>
+    <circle cx="240" cy="240" r="75" fill="#A64312"/>
+    <g fill="#A64312">
+      <circle cx="134" cy="134" r="15"/>
+      <circle cx="346" cy="346" r="15"/>
+    </g>
+  </g>
+</svg>

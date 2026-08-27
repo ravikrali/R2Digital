@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R2 — Components Starter</title>
+<link rel="icon" href="logo/R2-favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  /* ---- component layer, built entirely on tokens ---- */
+  .container{max-width:var(--container);margin:0 auto;padding-inline:var(--gutter)}
+  .stack>*+*{margin-top:var(--space-5)}
+  .section{padding-block:var(--space-8)}
+  .divider{height:1px;background:var(--border);margin-block:var(--space-6)}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 88%,transparent);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .nav-in{max-width:var(--container);margin:0 auto;padding:var(--space-3) var(--gutter);
+    display:flex;align-items:center;justify-content:space-between;gap:var(--space-5)}
+  .brand{display:flex;align-items:center;gap:var(--space-3);font-family:var(--font-display);
+    font-weight:700;font-size:var(--step-1);color:var(--text)}
+  .brand svg{width:38px;height:38px;border-radius:9px;display:block}
+  .nav-links{display:flex;gap:var(--space-5);align-items:center}
+  .nav-links a{color:var(--text-muted);font-size:var(--step--1);font-weight:500}
+  .nav-links a:hover{color:var(--text)}
+
+  /* buttons */
+  .btn-primary{font-family:var(--font-display);font-weight:600;font-size:var(--step-0);
+    background:var(--accent);color:var(--accent-contrast);border:none;border-radius:var(--radius-md);
+    padding:.7em 1.3em;cursor:pointer;transition:background var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-standard),box-shadow var(--dur-base)}
+  .btn-primary:hover{background:var(--accent-hover);box-shadow:var(--shadow-accent);transform:translateY(-1px)}
+  .btn-primary:active{background:var(--accent-pressed);transform:translateY(0)}
+  .btn-ghost{font-family:var(--font-display);font-weight:600;font-size:var(--step-0);
+    background:transparent;color:var(--text);border:1px solid var(--border-strong);
+    border-radius:var(--radius-md);padding:.7em 1.3em;cursor:pointer;transition:all var(--dur-fast)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+  .link-arrow{font-family:var(--font-display);font-weight:600;color:var(--link)}
+  .link-arrow:hover{color:var(--link-hover)}
+
+  /* chips */
+  .chip{display:inline-block;font-family:var(--font-display);font-size:var(--step--2);font-weight:600;
+    padding:.32em .8em;border-radius:var(--radius-pill);background:var(--accent-wash);color:var(--accent)}
+  .chip-row{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+
+  /* cards */
+  .grid{display:grid;gap:var(--space-5)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);
+    padding:var(--space-6);box-shadow:var(--shadow-xs);transition:transform var(--dur-base) var(--ease-emphasized),
+    box-shadow var(--dur-base)}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+  .card .num{font-family:var(--font-display);font-size:var(--step--1);font-weight:600;
+    letter-spacing:var(--tracking-caps);color:var(--accent)}
+  .card h3{margin:var(--space-2) 0 var(--space-2)}
+  .card p{color:var(--text-muted);margin:0;font-size:var(--step--1)}
+
+  /* inputs */
+  .field{display:flex;flex-direction:column;gap:var(--space-2);max-width:360px}
+  .field label{font-family:var(--font-display);font-weight:600;font-size:var(--step--1);color:var(--text)}
+  .field input{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);
+    padding:.7em .9em;font:inherit;color:var(--text)}
+  .field input::placeholder{color:var(--text-subtle)}
+  .field .help{color:var(--text-muted);font-size:var(--step--2)}
+
+  /* hero */
+  .hero{background:var(--r2-ink);color:#fff;border-radius:var(--radius-xl);overflow:hidden;
+    display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:var(--space-6);
+    padding:var(--space-8) var(--space-7)}
+  .hero h1{color:#fff;font-size:var(--display)}
+  .hero p{color:#AEB6C8;max-width:46ch}
+  .hero .eyebrow{color:var(--r2-orange-bright)}
+  /* the hero panel is ink in both themes, so its controls invert regardless */
+  .hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.38)}
+  .hero .btn-ghost:hover{border-color:#fff;color:#fff}
+  .hero-logo{display:flex;justify-content:center}
+  .hero-logo svg{width:100%;max-width:360px;border-radius:24px;box-shadow:var(--shadow-lg)}
+
+  /* swatches */
+  .sw-row{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--space-3)}
+  .sw{border:1px solid var(--border);border-radius:var(--radius-md);overflow:hidden;font-size:var(--step--2)}
+  .sw .c{height:56px}.sw .l{padding:.5em .6em;font-family:var(--font-mono);color:var(--text-muted)}
+
+  .toggle{display:inline-flex;align-items:center;gap:var(--space-2);cursor:pointer;
+    font-family:var(--font-display);font-weight:600;font-size:var(--step--1);color:var(--text);
+    border:1px solid var(--border-strong);background:var(--surface);padding:.5em .9em;border-radius:var(--radius-pill)}
+
+  @media(max-width:820px){.g3,.sw-row{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- shared logo symbol -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="og" cx="50%" cy="50%" r="71%">
+    <stop offset="0%" stop-color="#FFFFFF"/><stop offset="16%" stop-color="#D3DBE4"/>
+    <stop offset="42%" stop-color="#9BACBD"/><stop offset="72%" stop-color="#47698A"/><stop offset="100%" stop-color="#002346"/>
+    <animate attributeName="r" values="62%;84%;62%" keyTimes="0;0.5;1" dur="7s" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" repeatCount="indefinite"/>
+  </radialGradient>
+  <symbol id="badge" viewBox="0 0 640 480">
+    <rect x="4" width="632" height="480" rx="32" fill="url(#og)"/>
+    <clipPath id="bx"><rect x="4" width="632" height="480" rx="32"/></clipPath>
+    <circle cx="320" cy="240" r="150" fill="#fff"/><circle cx="320" cy="240" r="75" fill="#A64312"/>
+    <g clip-path="url(#bx)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="square">
+      <path d="M-30 508L655 -19"/><path d="M-30 515L655 -12"/><path d="M-30 522L655 -5"/>
+    </g>
+    <g class="sat" fill="#A64312" style="transform-box:view-box;transform-origin:320px 240px;animation:orbit 16s linear infinite">
+      <circle cx="214" cy="134" r="15"/><circle cx="426" cy="346" r="15"/>
+    </g>
+  </symbol>
+  <style>@keyframes orbit{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){.sat{animation:none}}</style>
+</defs></svg>
+
+<nav class="nav">
+  <div class="nav-in">
+    <div class="brand"><svg viewBox="0 0 640 480"><use href="#badge" width="640" height="480"/></svg> R2 Digital</div>
+    <div class="nav-links">
+      <a href="#">Services</a><a href="#">Network</a><a href="#">Insights</a><a href="#">About</a>
+      <button class="toggle" id="tg" onclick="var h=document.documentElement;h.dataset.theme=h.dataset.theme==='dark'?'light':'dark';this.lastChild.textContent=h.dataset.theme==='dark'?' Dark':' Light'"> Light</button>
+    </div>
+  </div>
+</nav>
+
+<main class="container section stack">
+
+  <div class="hero">
+    <div class="stack">
+      <div class="eyebrow">AI Transformation · Strategy · Delivery</div>
+      <h1>A network of specialists, engineered as one team.</h1>
+      <p>This starter is the R2 design system in motion — every element below is built only from <code>tokens.css</code>, so it themes automatically.</p>
+      <div class="chip-row" style="margin-top:var(--space-2)">
+        <button class="btn-primary">Start a project</button>
+        <button class="btn-ghost">Explore the network</button>
+      </div>
+    </div>
+    <div class="hero-logo"><svg viewBox="0 0 640 480"><use href="#badge" width="640" height="480"/></svg></div>
+  </div>
+
+  <section class="section stack">
+    <div class="eyebrow">Buttons &amp; links</div>
+    <div class="chip-row" style="align-items:center;gap:var(--space-4)">
+      <button class="btn-primary">Primary</button>
+      <button class="btn-ghost">Ghost</button>
+      <a class="link-arrow" href="#">Learn more →</a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="stack">
+    <div class="eyebrow">Capability cards</div>
+    <div class="grid g3">
+      <div class="card"><div class="num">01</div><h3>AI Solutions</h3><p>Agentic systems, RAG, and applied ML that ship to production.</p></div>
+      <div class="card"><div class="num">02</div><h3>Data Governance</h3><p>Quality, metadata, and security frameworks that scale.</p></div>
+      <div class="card"><div class="num">03</div><h3>Modern Architecture</h3><p>Cloud-for-AI platforms and enterprise architecture done right.</p></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="stack">
+    <div class="eyebrow">Chips &amp; domains</div>
+    <div class="chip-row">
+      <span class="chip">AI Solutions</span><span class="chip">Workflow Automation</span>
+      <span class="chip">Enterprise Architecture</span><span class="chip">Knowledge Management</span>
+      <span class="chip">Data Management</span><span class="chip">Cloud for AI</span>
+      <span class="chip">Data Quality</span><span class="chip">Data Governance</span>
+      <span class="chip">Data Security</span><span class="chip">Analytics</span><span class="chip">Metadata</span>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="stack">
+    <div class="eyebrow">Form field</div>
+    <div class="field">
+      <label for="e">Work email</label>
+      <input id="e" type="email" placeholder="you@company.com">
+      <span class="help">We'll route you to the right specialist.</span>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="stack">
+    <div class="eyebrow">Type scale</div>
+    <div style="font-size:var(--step-5);font-family:var(--font-display);font-weight:700">Display / H1</div>
+    <div style="font-size:var(--step-3);font-family:var(--font-display);font-weight:600">Heading / H2</div>
+    <div style="font-size:var(--step-1);font-family:var(--font-display);font-weight:600">Subhead / H3</div>
+    <p>Body copy in Inter — R2 brings together specialized technologists to provide thought leadership, consulting, and delivery for enterprise clients.</p>
+    <div class="eyebrow">Eyebrow · Space Grotesk caps</div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="stack">
+    <div class="eyebrow">Core palette</div>
+    <div class="sw-row">
+      <div class="sw"><div class="c" style="background:#002346"></div><div class="l">#002346</div></div>
+      <div class="sw"><div class="c" style="background:#A64312"></div><div class="l">#A64312</div></div>
+      <div class="sw"><div class="c" style="background:#C04F15"></div><div class="l">#C04F15</div></div>
+      <div class="sw"><div class="c" style="background:#47698A"></div><div class="l">#47698A</div></div>
+      <div class="sw"><div class="c" style="background:#9BACBD"></div><div class="l">#9BACBD</div></div>
+      <div class="sw"><div class="c" style="background:#EDF0F5;border-bottom:1px solid var(--border)"></div><div class="l">#EDF0F5</div></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

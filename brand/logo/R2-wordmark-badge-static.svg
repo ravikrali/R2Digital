@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="t d">
+  <title id="t">R2 Digital wordmark logo (static)</title>
+  <desc id="d">Secondary logo, static: R2 DIGITAL wordmark (Orbitron) in ink navy on a radial glow badge.</desc>
+  <defs>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&amp;display=swap');</style>
+    <radialGradient id="wm-base-s" cx="50%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="18%" stop-color="#E4EAF1"/>
+      <stop offset="45%" stop-color="#9FB0C2"/><stop offset="72%" stop-color="#3E5B79"/><stop offset="100%" stop-color="#002346"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" width="632" height="480" rx="32" fill="url(#wm-base-s)"/>
+  <text x="320" y="250" text-anchor="middle" font-family="'Orbitron',sans-serif" font-size="120" font-weight="800" fill="#002346">R2</text>
+  <text x="320" y="336" text-anchor="middle" font-family="'Orbitron',sans-serif" font-size="42" font-weight="600" fill="#002346" letter-spacing="4">DIGITAL</text>
+</svg>

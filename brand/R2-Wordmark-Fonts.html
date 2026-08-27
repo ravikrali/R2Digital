@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R2 — Wordmark Font Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@600;700;800&family=Michroma&family=Chakra+Petch:wght@500;600;700&family=Rajdhani:wght@600;700&family=Exo+2:wght@600;700;800&family=Oxanium:wght@600;700;800&family=Saira+Semi+Condensed:wght@600;700&family=Audiowide&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#002346;--accent:#A64312;--bg:#EDF0F5;--dark:#00162C;--fb:'Inter',system-ui,sans-serif;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--fb);background:#F1F4F9;color:#1a2540;line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  h1,h2{font-family:'Exo 2',sans-serif;letter-spacing:-.01em}
+  .eyebrow{font-family:'Chakra Petch',sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+  .hero{background:var(--dark);color:#fff;padding:44px 0 38px}
+  .hero h1{font-size:clamp(26px,4vw,40px);font-weight:700;margin:12px 0 10px}
+  .hero p{max-width:660px;color:#9FB3C6;font-size:16px}
+  section{padding:40px 0}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .card{border:1px solid #E1E6F0;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.05);transition:.2s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(0,35,70,.12)}
+  .stage{padding:22px;display:flex;align-items:center;justify-content:center;background:var(--bg)}
+  .stage svg{width:100%;max-width:330px;border-radius:20px;box-shadow:0 14px 34px rgba(0,35,70,.20)}
+  .cap{padding:14px 20px 18px;border-top:1px solid #EEF1F7;display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+  .cap .n{font-family:'Chakra Petch',sans-serif;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .cap h2{font-size:17px;margin:5px 0 4px;color:#0b2b52;font-family:'Exo 2',sans-serif;font-weight:700}
+  .cap p{font-size:13px;color:#5a6479}
+  .tag{flex-shrink:0;font-family:'Chakra Petch',sans-serif;font-size:10px;font-weight:600;color:#0b2b52;background:#EDF0F5;border:1px solid #dbe2ec;padding:3px 9px;border-radius:999px}
+  footer{background:var(--dark);color:#9FB3C6;padding:36px 0;text-align:center}
+  footer h2{color:#fff;font-size:20px;margin-bottom:8px}
+  footer p{font-size:14px;max-width:620px;margin:0 auto}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- reusable badge background (static glow) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="wm" cx="50%" cy="46%" r="70%">
+    <stop offset="0%" stop-color="#FFFFFF"/><stop offset="18%" stop-color="#E4EAF1"/>
+    <stop offset="45%" stop-color="#9FB0C2"/><stop offset="72%" stop-color="#3E5B79"/><stop offset="100%" stop-color="#002346"/>
+  </radialGradient>
+</defs></svg>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#C86A3C">R2 · Wordmark Type</div>
+    <h1>Pick a modern digital typeface</h1>
+    <p>Eight tech/futuristic fonts, each rendering “R2 / Digital” inside the badge so you can judge them in context. All are free for commercial use (Google Fonts). This only changes the secondary wordmark logo — the body/UI type stays Inter, and the primary orbital mark is untouched.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="grid">
+
+      <!-- 1 Orbitron -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="250" text-anchor="middle" font-family="'Orbitron'" font-size="118" font-weight="800" fill="#002346">R2</text>
+          <text x="320" y="332" text-anchor="middle" font-family="'Orbitron'" font-size="40" font-weight="600" fill="#002346" letter-spacing="4">DIGITAL</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 1</div><h2>Orbitron</h2><p>Sci-fi geometric. The classic “space/tech” look — bold and unmistakably digital.</p></div><span class="tag">Bold</span></div>
+      </div>
+
+      <!-- 2 Michroma -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="248" text-anchor="middle" font-family="'Michroma'" font-size="108" fill="#002346">R2</text>
+          <text x="320" y="330" text-anchor="middle" font-family="'Michroma'" font-size="34" fill="#002346" letter-spacing="2">Digital</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 2</div><h2>Michroma</h2><p>Wide, even, corporate-futuristic. Feels like a modern tech-platform mark.</p></div><span class="tag">Wide</span></div>
+      </div>
+
+      <!-- 3 Chakra Petch -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="256" text-anchor="middle" font-family="'Chakra Petch'" font-size="165" font-weight="600" fill="#002346">R2</text>
+          <text x="320" y="334" text-anchor="middle" font-family="'Chakra Petch'" font-size="52" font-weight="500" fill="#002346" letter-spacing="2">Digital</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 3</div><h2>Chakra Petch</h2><p>Squared, technical, with cut corners. Modern and a bit industrial — my top pick.</p></div><span class="tag">Recommended</span></div>
+      </div>
+
+      <!-- 4 Rajdhani -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="258" text-anchor="middle" font-family="'Rajdhani'" font-size="192" font-weight="700" fill="#002346">R2</text>
+          <text x="320" y="336" text-anchor="middle" font-family="'Rajdhani'" font-size="58" font-weight="600" fill="#002346" letter-spacing="3">DIGITAL</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 4</div><h2>Rajdhani</h2><p>Condensed and squared. Tall, efficient, dashboard-like — very “data”.</p></div><span class="tag">Condensed</span></div>
+      </div>
+
+      <!-- 5 Exo 2 -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="256" text-anchor="middle" font-family="'Exo 2'" font-size="168" font-weight="700" fill="#002346">R2</text>
+          <text x="320" y="334" text-anchor="middle" font-family="'Exo 2'" font-size="54" font-weight="600" fill="#002346" letter-spacing="1">Digital</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 5</div><h2>Exo 2</h2><p>Smooth modern geometric. Futuristic but friendly and highly legible.</p></div><span class="tag">Versatile</span></div>
+      </div>
+
+      <!-- 6 Oxanium -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="256" text-anchor="middle" font-family="'Oxanium'" font-size="162" font-weight="700" fill="#002346">R2</text>
+          <text x="320" y="334" text-anchor="middle" font-family="'Oxanium'" font-size="52" font-weight="600" fill="#002346" letter-spacing="2">Digital</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 6</div><h2>Oxanium</h2><p>Rounded techno with angled joints. Energetic, contemporary, approachable.</p></div><span class="tag">Rounded</span></div>
+      </div>
+
+      <!-- 7 Saira Semi Condensed -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="256" text-anchor="middle" font-family="'Saira Semi Condensed'" font-size="178" font-weight="700" fill="#002346">R2</text>
+          <text x="320" y="334" text-anchor="middle" font-family="'Saira Semi Condensed'" font-size="54" font-weight="600" fill="#002346" letter-spacing="2">Digital</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 7</div><h2>Saira Semi&nbsp;Cond.</h2><p>Clean technical sans. Understated modern-tech — the most “enterprise” of the set.</p></div><span class="tag">Refined</span></div>
+      </div>
+
+      <!-- 8 Audiowide -->
+      <div class="card"><div class="stage">
+        <svg viewBox="0 0 640 480"><rect x="4" width="632" height="480" rx="32" fill="url(#wm)"/>
+          <text x="320" y="248" text-anchor="middle" font-family="'Audiowide'" font-size="118" fill="#002346">R2</text>
+          <text x="320" y="330" text-anchor="middle" font-family="'Audiowide'" font-size="38" fill="#002346" letter-spacing="1">Digital</text>
+        </svg></div>
+        <div class="cap"><div><div class="n">Option 8</div><h2>Audiowide</h2><p>Retro-digital display. Distinctive and playful — leans the most “gadget”.</p></div><span class="tag">Display</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Tell me a number</h2>
+    <p>Pick 1–8 (and I can tune size, weight, and letter-spacing). I'll bake it into R2-wordmark-badge.svg (animated + static), convert the letters to outlines for print, and note the choice in the design system. Want it to also become the display font brand-wide, or stay just the logo? Your call.</p>
+  </div>
+</footer>
+
+</body>
+</html>
