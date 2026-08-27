@@ -237,8 +237,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .btn--ghost:hover { background: var(--surface); border-color: var(--navy-800); color: var(--text); }
 
-.section--ink .btn--ghost { color: #fff; border-color: rgba(255, 255, 255, .38); }
-.section--ink .btn--ghost:hover { background: rgba(255, 255, 255, .10); border-color: #fff; color: #fff; }
+/* Ghost buttons on any dark ground (hero, ink sections) need inverted ink,
+   otherwise the label is navy-on-navy and only appears on hover. */
+.section--ink .btn--ghost,
+.hero .btn--ghost { color: #fff; border-color: rgba(255, 255, 255, .38); }
+.section--ink .btn--ghost:hover,
+.hero .btn--ghost:hover { background: rgba(255, 255, 255, .10); border-color: #fff; color: #fff; }
 
 .btn--sm { padding: 10px 18px; font-size: var(--step--1); }
 .btn--block { width: 100%; }
@@ -460,6 +464,193 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin: 0 auto var(--s6);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
+}
+
+/* --- Hero capability diagram ----------------------------------------------
+   Two bands in one SVG: the four-move approach across the top, the six
+   competencies orbiting the R2 hub below. One 13.2s loop lights each
+   competency in turn (6 x 2.2s); the approach band runs its own 8.8s loop
+   (4 x 2.2s). Every animated child derives its offset from --i, so the
+   markup carries only an index. */
+.hero__diagram {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  margin: 0 auto var(--s5);
+  overflow: visible;
+}
+.r2d text {
+  font-family: var(--font-body);
+  text-anchor: middle;
+  fill: #9FBBD6;
+}
+
+.r2d-eyebrow {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  fill: #7FA5C8;
+}
+
+/* Approach band */
+.r2d-step__box  { fill: rgba(255, 255, 255, .06); stroke: rgba(255, 255, 255, .22); stroke-width: 1; }
+.r2d-step__live {
+  fill: rgba(214, 38, 6, .16);
+  stroke: #FF6A47;
+  stroke-width: 1.2;
+  opacity: 0;
+  animation: r2d-step-live 8.8s var(--ease) infinite;
+  animation-delay: calc(var(--i) * 2.2s);
+}
+.r2d-step__label {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  fill: #C3D6E8;
+  opacity: .6;
+  animation: r2d-step-label 8.8s var(--ease) infinite;
+  animation-delay: calc(var(--i) * 2.2s);
+}
+.r2d-step__link {
+  stroke: rgba(255, 255, 255, .34);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-dasharray: 2.5 3.5;
+  animation: r2d-dash 1.4s linear infinite;
+}
+
+/* Orbit */
+.r2d-orbit {
+  fill: none;
+  stroke: rgba(255, 255, 255, .22);
+  stroke-width: 1;
+  stroke-dasharray: 1.5 7;
+}
+.r2d-sweep {
+  transform-box: view-box;
+  transform-origin: 170px 224px;
+  animation: r2d-spin 13.2s linear infinite;
+}
+.r2d-sweep__arc {
+  fill: none;
+  stroke: #FF6A47;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  opacity: .5;
+}
+.r2d-sweep__head { fill: #FF6A47; }
+
+/* Spokes: a faint static line, plus an accent line that draws itself
+   from the node in to the hub while that competency is lit. */
+.r2d-spoke {
+  fill: none;
+  stroke: rgba(255, 255, 255, .2);
+  stroke-width: 1.1;
+}
+.r2d-flow {
+  fill: none;
+  stroke: #FF6A47;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-dasharray: 41;
+  stroke-dashoffset: 41;
+  opacity: 0;
+  animation: r2d-flow 13.2s var(--ease) infinite;
+  animation-delay: calc(var(--i) * 2.2s);
+}
+
+/* Hub */
+.r2d-hub { stroke: rgba(255, 255, 255, .26); stroke-width: 1; }
+.r2d-hub__glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: r2d-breathe 6.6s var(--ease) infinite;
+}
+.r2d-hub__name {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  fill: #fff;
+}
+.r2d-hub__sub {
+  font-size: 6.5px;
+  font-weight: 600;
+  letter-spacing: .26em;
+  text-transform: uppercase;
+  fill: #8FB2D2;
+}
+
+/* Competency nodes */
+.r2d-node__disc { fill: rgba(255, 255, 255, .07); stroke: rgba(255, 255, 255, .24); stroke-width: 1; }
+.r2d-node__icon {
+  fill: none;
+  stroke: #A8C4DE;
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .8;
+  animation: r2d-node 13.2s var(--ease) infinite;
+  animation-delay: calc(var(--i) * 2.2s);
+}
+.r2d-node__halo {
+  fill: none;
+  stroke: #FF6A47;
+  stroke-width: 1.6;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: r2d-halo 13.2s var(--ease) infinite;
+  animation-delay: calc(var(--i) * 2.2s);
+}
+
+/* Caption: six labels stacked on one baseline, each shown in its own slot */
+.r2d-caption {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  fill: #E3EDF7;
+  opacity: 0;
+  animation: r2d-caption 13.2s var(--ease) infinite;
+  animation-delay: calc(var(--i) * 2.2s);
+}
+
+@keyframes r2d-spin { to { transform: rotate(360deg); } }
+@keyframes r2d-dash { to { stroke-dashoffset: -6; } }
+@keyframes r2d-breathe {
+  0%, 100% { opacity: .55; transform: scale(.9); }
+  50%      { opacity: 1;   transform: scale(1.06); }
+}
+@keyframes r2d-step-live {
+  0%, 25%, 100% { opacity: 0; }
+  4%, 20%       { opacity: 1; }
+}
+@keyframes r2d-step-label {
+  0%, 25%, 100% { opacity: .6; }
+  4%, 20%       { opacity: 1; }
+}
+@keyframes r2d-node {
+  0%, 16.66%, 100% { opacity: .8; stroke: #A8C4DE; }
+  2%, 14.5%        { opacity: 1;  stroke: #FFFFFF; }
+}
+@keyframes r2d-halo {
+  0%, 16.66%, 100% { opacity: 0;  transform: scale(.78); }
+  3%               { opacity: .85; transform: scale(.92); }
+  13%              { opacity: 0;  transform: scale(1.5); }
+}
+@keyframes r2d-flow {
+  0%, 100% { opacity: 0; stroke-dashoffset: 41; }
+  2%       { opacity: 1; stroke-dashoffset: 41; }
+  11%      { opacity: 1; stroke-dashoffset: 0; }
+  15%      { opacity: 0; stroke-dashoffset: 0; }
+  16.66%   { opacity: 0; stroke-dashoffset: 41; }
+}
+@keyframes r2d-caption {
+  0%, 16.66%, 100% { opacity: 0; }
+  1.8%, 15.4%      { opacity: 1; }
 }
 .hero__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s4); text-align: center; }
 .hero__stat-num {
@@ -1070,13 +1261,22 @@ body.modal-open { overflow: hidden; }
     transition-duration: .01ms !important;
   }
   .card:hover, .news-card:hover, .btn:hover, .archive-item:hover { transform: none; }
+
+  /* The blanket rule above snaps every animation to its 100% frame, which for
+     the hero diagram means an empty caption line. Pin a readable static state
+     instead: full-strength labels, the first competency named. */
+  .r2d-step__label { opacity: 1; }
+  .r2d-node__icon  { opacity: .9; stroke: #CFE0F0; }
+  .r2d-caption     { opacity: 0; }
+  .r2d-caption--first { opacity: 1; }
 }
 
 /* --------------------------------------------------------------------------
    18. Print
    -------------------------------------------------------------------------- */
 @media print {
-  .site-header, .modal, .toast, .cta-band__actions, .nav-toggle, .filters { display: none !important; }
+  .site-header, .modal, .toast, .cta-band__actions, .nav-toggle, .filters,
+  .hero__diagram { display: none !important; }
   body { background: #fff; color: #000; }
   .hero, .section--ink, .page-head { background: #fff !important; color: #000 !important; }
   .hero h1, .section--ink h2, .page-head h1 { color: #000 !important; }
