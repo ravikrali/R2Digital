@@ -6,7 +6,7 @@
     { "name": "MIT Technology Review",      "url": "https://www.technologyreview.com/feed/",                          "tier": 1, "category": "AI" },
     { "name": "MIT Sloan Management Review","url": "https://sloanreview.mit.edu/feed/",                               "tier": 1, "category": "Strategy" },
     { "name": "MIT News — AI",              "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",         "tier": 1, "category": "Research" },
-    { "name": "MIT CSAIL",                  "url": "https://www.csail.mit.edu/rss.xml",                              "tier": 1, "category": "Research" },
+    { "name": "MIT CSAIL",                  "url": "https://www.csail.mit.edu/rss.xml",                              "tier": 1, "category": "Research", "optional": true },
     { "name": "McKinsey Insights",          "url": "https://www.mckinsey.com/insights/rss",                          "tier": 1, "category": "Strategy" },
     { "name": "Google Research",            "url": "https://research.google/blog/rss/",                              "tier": 1, "category": "Research" },
     { "name": "Google DeepMind",            "url": "https://deepmind.google/blog/rss.xml",                           "tier": 1, "category": "Research" },
