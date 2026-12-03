@@ -1,9 +1,10 @@
 /* ==========================================================================
    R2 Digital LLC - www.r2dw.com
-   Light bluish-grey ground, dark navy ink, single hot accent (#d62606).
+   Light bluish-grey ground, dark navy ink, single deep-brown accent (#4d1903).
+   The accent is near-black, so dark grounds use --accent-light, its tint.
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap');
 
 /* --------------------------------------------------------------------------
    1. Tokens
@@ -18,18 +19,21 @@
   --mist:     #8CA3BB;
 
   /* Ground - light bluish grey */
-  --bg:        #E8EEF5;
-  --bg-alt:    #DEE7F1;
+  --bg:        #d8e2f0;
+  --bg-alt:    #CAD7E9;
   --surface:   #FFFFFF;
-  --surface-2: #F4F7FB;
-  --border:    #CEDBE9;
-  --border-strong: #B4C7DB;
+  --surface-2: #EDF2F9;
+  --border:    #BCCCE0;
+  --border-strong: #A2B8D2;
 
   /* Action */
-  --accent:       #d62606;
-  --accent-hover: #B31F04;
-  --accent-text:  #A81D04;   /* AA-safe for small text on --bg (6.3:1) */
-  --accent-wash:  #FDECE8;
+  --accent:       #4d1903;   /* buttons and marks on light ground; 11.0:1 on --bg */
+  --accent-hover: #6B2606;   /* white label still 11.0:1 */
+  --accent-text:  #4d1903;   /* dark enough to double as link/label ink */
+  --accent-wash:  #F7ECE6;
+  --accent-light: #E78155;   /* same hue, for navy grounds where --accent vanishes */
+  --accent-rgb:       77, 25, 3;
+  --accent-light-rgb: 231, 129, 85;
 
   /* Semantic */
   --text:        var(--navy-800);
@@ -37,8 +41,9 @@
   --text-invert: #EAF1F9;
 
   /* Type */
-  --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
-  --font-body: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --step--1: clamp(0.80rem, 0.77rem + 0.15vw, 0.875rem);
   --step-0:  clamp(1.00rem, 0.96rem + 0.20vw, 1.0625rem);
@@ -61,7 +66,7 @@
   --shadow-sm: 0 2px 6px rgba(0, 35, 70, .07), 0 4px 12px rgba(0, 35, 70, .05);
   --shadow-md: 0 6px 18px rgba(0, 35, 70, .10), 0 2px 6px rgba(0, 35, 70, .06);
   --shadow-lg: 0 18px 48px rgba(0, 35, 70, .16);
-  --shadow-accent: 0 6px 18px rgba(214, 38, 6, .28);
+  --shadow-accent: 0 6px 18px rgba(var(--accent-rgb), .26);
 
   --container: 1180px;
   --gutter: clamp(20px, 5vw, 48px);
@@ -177,9 +182,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   display: inline-flex;
   align-items: center;
   gap: var(--s2);
-  font-family: var(--font-display);
+  font-family: var(--font-mono);
   font-size: var(--step--1);
-  font-weight: 600;
+  font-weight: 500;
   letter-spacing: .16em;
   text-transform: uppercase;
   color: var(--accent-text);
@@ -191,8 +196,17 @@ ul { margin: 0; padding: 0; list-style: none; }
   background: var(--accent);
   border-radius: 2px;
 }
-.section--ink .eyebrow { color: #FF7A5C; }
-.section--ink .eyebrow::before { background: var(--accent); }
+/* --accent is near-black, so on navy the eyebrow and its rule need the tint.
+   Three dark grounds carry eyebrows: .hero, .section--ink and .page-head
+   (the archive header). Where the eyebrow sits inside a .section-head the
+   more specific .section-head p wins the text colour, but the rule below is
+   still what keeps the dash visible. */
+.section--ink .eyebrow,
+.page-head .eyebrow,
+.hero .eyebrow { color: var(--accent-light); }
+.section--ink .eyebrow::before,
+.page-head .eyebrow::before,
+.hero .eyebrow::before { background: var(--accent-light); }
 
 .grid { display: grid; gap: var(--s5); }
 .grid--2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
@@ -229,6 +243,18 @@ ul { margin: 0; padding: 0; list-style: none; }
   box-shadow: var(--shadow-accent);
 }
 .btn--primary:hover { background: var(--accent-hover); color: #fff; }
+
+/* --accent is 1.1:1 against the navy hero, so a dark-brown button there would
+   read as a hole rather than a call to action. On dark grounds the fill and
+   the label swap: tint behind, deep brown in front (5.3:1). */
+.hero .btn--primary,
+.section--ink .btn--primary {
+  background: var(--accent-light);
+  color: var(--accent);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .3);
+}
+.hero .btn--primary:hover,
+.section--ink .btn--primary:hover { background: #F2A079; color: var(--accent); }
 
 .btn--ghost {
   background: transparent;
@@ -399,7 +425,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   overflow: hidden;
   background:
     radial-gradient(90% 120% at 82% 12%, rgba(18, 68, 103, .55) 0%, transparent 58%),
-    radial-gradient(120% 110% at 8% 96%, rgba(214, 38, 6, .16) 0%, transparent 55%),
+    radial-gradient(120% 110% at 8% 96%, rgba(var(--accent-light-rgb), .15) 0%, transparent 55%),
     linear-gradient(168deg, var(--navy-700) 0%, var(--navy-800) 52%, var(--navy-900) 100%);
   color: var(--text-invert);
   padding-block: clamp(64px, 10vw, 128px);
@@ -427,7 +453,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 900px) { .hero__grid { grid-template-columns: 1fr; } }
 
 .hero h1 { color: #fff; margin-bottom: var(--s5); }
-.hero h1 .accent { color: #FF6A47; }
+.hero h1 .accent { color: var(--accent-light); }
 
 .hero__lede {
   font-size: var(--step-1);
@@ -497,8 +523,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* Approach band */
 .r2d-step__box  { fill: rgba(255, 255, 255, .06); stroke: rgba(255, 255, 255, .22); stroke-width: 1; }
 .r2d-step__live {
-  fill: rgba(214, 38, 6, .16);
-  stroke: #FF6A47;
+  fill: rgba(var(--accent-light-rgb), .16);
+  stroke: var(--accent-light);
   stroke-width: 1.2;
   opacity: 0;
   animation: r2d-step-live 8.8s var(--ease) infinite;
@@ -536,12 +562,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .r2d-sweep__arc {
   fill: none;
-  stroke: #FF6A47;
+  stroke: var(--accent-light);
   stroke-width: 1.8;
   stroke-linecap: round;
   opacity: .5;
 }
-.r2d-sweep__head { fill: #FF6A47; }
+.r2d-sweep__head { fill: var(--accent-light); }
 
 /* Spokes: a faint static line, plus an accent line that draws itself
    from the node in to the hub while that competency is lit. */
@@ -552,7 +578,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .r2d-flow {
   fill: none;
-  stroke: #FF6A47;
+  stroke: var(--accent-light);
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-dasharray: 41;
@@ -597,7 +623,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .r2d-node__halo {
   fill: none;
-  stroke: #FF6A47;
+  stroke: var(--accent-light);
   stroke-width: 1.6;
   opacity: 0;
   transform-box: fill-box;
@@ -761,7 +787,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .step h3 { font-size: var(--step-1); margin-bottom: var(--s2); }
 .step p { color: var(--text-muted); font-size: .94rem; }
 .section--ink .step p { color: #A9C2DA; }
-.section--ink .step__num { color: #FF6A47; opacity: .45; }
+.section--ink .step__num { color: var(--accent-light); opacity: .45; }
 
 /* --------------------------------------------------------------------------
    8. Insights (own publications)
@@ -1163,7 +1189,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .field input::placeholder, .field textarea::placeholder { color: #93A9BF; }
 .field input:focus, .field textarea:focus {
-  outline: 3px solid rgba(214, 38, 6, .35);
+  outline: 3px solid rgba(var(--accent-rgb), .35);
   outline-offset: 0;
   border-color: var(--accent);
   background: var(--surface);
@@ -1199,7 +1225,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   border: 1px solid;
 }
 .form-alert.is-shown { display: block; }
-.form-alert--error { background: var(--accent-wash); border-color: var(--accent); color: #7E1603; }
+.form-alert--error { background: var(--accent-wash); border-color: var(--accent); color: var(--accent); }
 
 /* honeypot */
 .hp { position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; overflow: hidden; }
@@ -1231,7 +1257,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .toast.is-visible { transform: translate(-50%, 0); }
 .toast--error { border-left-color: var(--accent); }
 .toast__icon { flex: none; display: grid; place-items: center; color: #2FBF71; }
-.toast--error .toast__icon { color: #FF7A5C; }
+.toast--error .toast__icon { color: var(--accent-light); }
 .toast__close {
   flex: none; margin-left: auto;
   background: transparent; border: 0; color: #A9C2DA;

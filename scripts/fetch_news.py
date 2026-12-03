@@ -16,7 +16,7 @@ Usage:
     python scripts/fetch_news.py               # normal daily run
     python scripts/fetch_news.py --seed 40     # backfill more on first run
     python scripts/fetch_news.py --dry-run     # score and print, write nothing
-    python scripts/fetch_news.py --gate-et-8am # exit 0 unless it is 08:xx in New York
+    python scripts/fetch_news.py --once-per-day # exit 0 if today is already in the CSV
 """
 
 from __future__ import annotations
@@ -356,16 +356,27 @@ def write_json(rows):
 # Main
 # --------------------------------------------------------------------------
 
-def is_et_8am():
-    """True when it is the 8 o'clock hour in New York.
+def already_ran_today():
+    """True when data/articles.csv already carries a row stamped with today.
 
-    GitHub Actions cron is UTC-only and has no DST awareness, so the workflow
-    fires at both 12:00 and 13:00 UTC and this gate lets exactly one of them
-    through - 08:00 America/New_York year round.
+    This replaces an earlier gate that required the New York hour to be exactly
+    08. GitHub Actions does not run cron on time - it queues schedules and can
+    deliver them hours late, and the runs through October 2026 landed between
+    10:00 and 15:00 ET. The hour check rejected every one of them, so the feed
+    silently stopped updating while the workflow kept reporting success.
+
+    Keying off the CSV instead is drift-proof and still does the job the hour
+    check was there for: collapsing the 12:00 and 13:00 UTC crons into one
+    append per day, whenever the runner actually gets to them.
     """
-    if ZoneInfo is None:
-        return True
-    return datetime.now(ZoneInfo("America/New_York")).hour == 8
+    if not CSV_PATH.exists():
+        return False
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    try:
+        with CSV_PATH.open(encoding="utf-8", newline="") as fh:
+            return any(r.get("date_added") == today for r in csv.DictReader(fh))
+    except OSError:
+        return False
 
 
 def main():
@@ -373,15 +384,16 @@ def main():
     ap.add_argument("--seed", type=int, default=0,
                     help="override how many articles to keep this run")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--once-per-day", action="store_true",
+                    help="no-op if today's date is already in the CSV")
     ap.add_argument("--gate-et-8am", action="store_true",
-                    help="no-op unless the current hour in New York is 08")
+                    dest="once_per_day",
+                    help="deprecated alias for --once-per-day")
     args = ap.parse_args()
 
-    if args.gate_et_8am and not is_et_8am():
-        now_et = (datetime.now(ZoneInfo("America/New_York")).isoformat()
-                  if ZoneInfo else "unknown")
-        print("Gate: not the 08:00 America/New_York hour ({}) - skipping."
-              .format(now_et))
+    if args.once_per_day and already_ran_today():
+        print("Gate: {} is already in the CSV - nothing to do."
+              .format(datetime.now(timezone.utc).strftime("%Y-%m-%d")))
         return 0
 
     cfg = json.loads(SOURCES.read_text(encoding="utf-8"))

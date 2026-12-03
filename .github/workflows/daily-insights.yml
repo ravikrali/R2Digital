@@ -5,9 +5,14 @@ name: Daily Industry Insights
 # data/articles.csv (regenerating data/articles.json, which the site reads).
 #
 # GitHub cron is UTC-only and DST-blind, so this fires at BOTH 12:00 and 13:00
-# UTC. The --gate-et-8am flag lets exactly one of them through: the one where
-# the local hour in America/New_York is 08. That gives a true 8:00 AM ET run
-# every day, summer and winter.
+# UTC. The --once-per-day flag lets exactly one of them through, by skipping
+# the run when today's date is already in data/articles.csv.
+#
+# This replaced a gate that required the New York hour to be exactly 08.
+# GitHub queues scheduled runs and delivers them late under load - the runs
+# through October 2026 arrived between 10:00 and 15:00 ET - so that gate
+# rejected every one while the workflow still reported success, and the feed
+# quietly stopped updating. Keying off the CSV survives any amount of drift.
 
 on:
   schedule:
@@ -20,7 +25,7 @@ on:
         required: false
         default: '10'
       gate:
-        description: 'Only run if it is 8 AM in New York'
+        description: 'Skip if today is already in the CSV'
         required: false
         type: boolean
         default: false
@@ -54,7 +59,7 @@ jobs:
         run: |
           GATE=""
           if [ "$IS_SCHEDULED" = "true" ] || [ "$WANT_GATE" = "true" ]; then
-            GATE="--gate-et-8am"
+            GATE="--once-per-day"
           fi
           echo "Running with count=$COUNT gate='${GATE:-none}'"
           python scripts/fetch_news.py --seed "$COUNT" $GATE

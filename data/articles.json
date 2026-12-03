@@ -1,7 +1,115 @@
 {
- "generated": "2026-08-27T15:09:50Z",
- "count": 58,
+ "generated": "2026-12-03T01:23:28Z",
+ "count": 70,
  "articles": [
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-12-01",
+   "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - automating painful bottlenecks like..."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-12-01",
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "source": "MIT Technology Review",
+   "category": "Agentic AI",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an..."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-12-01",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "source": "NVIDIA",
+   "category": "Agentic AI",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new..."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-30",
+   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+   "source": "AWS Machine Learning",
+   "category": "Governance",
+   "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate..."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-30",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "source": "OpenAI",
+   "category": "Agentic AI",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-27",
+   "title": "Building Your First Agentic Use Case: New Whitepaper Offers a Road Map for Enterprise AI",
+   "source": "SAP News",
+   "category": "Agentic AI",
+   "url": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/",
+   "summary": "Enterprise AI success depends on trusted data, business context, human accountability, and a disciplined approach to autonomy."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-26",
+   "title": "Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparameter..."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-24",
+   "title": "Agentic system personalizes physical controls to help users “DJ their art”",
+   "source": "MIT News — AI",
+   "category": "Agentic AI",
+   "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+   "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-20",
+   "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
+   "summary": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-19",
+   "title": "Guardrails and cost control for your agentic workloads with Amazon Redshift",
+   "source": "AWS Big Data",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/big-data/guardrails-and-cost-control-for-your-agentic-workloads-with-amazon-redshift/",
+   "summary": "AI agents are becoming major consumers of warehouse data, and two risks decide whether they reach production: excessive agency and unbounded consumption. Learn how to run agentic analytics on Amazon Redshift safely and without runaway costs, using one model..."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-17",
+   "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+   "source": "Microsoft Azure",
+   "category": "Agentic AI",
+   "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+   "summary": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context..."
+  },
+  {
+   "date_added": "2026-12-03",
+   "published": "2026-11-17",
+   "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+   "source": "Microsoft Azure",
+   "category": "Agentic AI",
+   "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+   "summary": "Our new integrations let AI agents reason across Oracle’s business-critical data. The post Microsoft and Oracle bring agentic AI into flow of enterprise work appeared first on Microsoft Azure Blog ."
+  },
   {
    "date_added": "2026-08-27",
    "published": "2026-08-27",
