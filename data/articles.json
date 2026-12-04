@@ -1,7 +1,52 @@
 {
- "generated": "2026-12-03T01:23:28Z",
- "count": 70,
+ "generated": "2026-12-04T07:29:24Z",
+ "count": 80,
  "articles": [
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-12-03",
+   "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring secure compute environments that can be paused and resumed without incurring idle..."
+  },
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-12-03",
+   "title": "Seeing the future with enterprise AI",
+   "source": "MIT News — AI",
+   "category": "AI Strategy",
+   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems."
+  },
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-12-03",
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "source": "NVIDIA",
+   "category": "AI",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday..."
+  },
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-12-03",
+   "title": "Beyond the semantic model: composable metrics for AI agents",
+   "source": "Databricks",
+   "category": "Data",
+   "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+   "summary": "Traditional semantic models bring together the tables, relationships, and metrics..."
+  },
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-12-01",
+   "title": "Securing the enterprise with AI detection and response",
+   "source": "MIT Technology Review",
+   "category": "Agentic AI",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no..."
+  },
   {
    "date_added": "2026-12-03",
    "published": "2026-12-01",
@@ -66,6 +111,15 @@
    "summary": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparameter..."
   },
   {
+   "date_added": "2026-12-04",
+   "published": "2026-11-24",
+   "title": "Supercharging AI Agents: Build a Git-Based Engineering Knowledge Framework in 20 Minutes",
+   "source": "Salesforce Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.salesforce.com/supercharging-ai-agents-build-a-git-based-engineering-knowledge-framework-in-20-minutes/",
+   "summary": "Imagine deploying AI agents that troubleshoot production incidents, generate pull requests, and execute engineering tasks faster than your team can document its decisions. Now imagine those agents relying on outdated architecture, contradictory discussions..."
+  },
+  {
    "date_added": "2026-12-03",
    "published": "2026-11-24",
    "title": "Agentic system personalizes physical controls to help users “DJ their art”",
@@ -84,6 +138,24 @@
    "summary": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models."
   },
   {
+   "date_added": "2026-12-04",
+   "published": "2026-11-19",
+   "title": "Agentic AI Vendor Evaluation: Healthcare Guide | Snowflake",
+   "source": "Snowflake",
+   "category": "Agentic AI",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/agentic-ai-vendor-evaluation",
+   "summary": "Evaluate agentic AI vendors with Snowflake's 13-point framework for healthcare and life sciences. Download the enterprise evaluation today."
+  },
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-11-19",
+   "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+   "summary": "Amazon Bedrock AgentCore payments now supports AWS Marketplace, so agents can discover and buy x402-enabled products, APIs, data, and content and pay in USD on the developer's AWS bill, with no stablecoin wallets or API keys. This post walks through a..."
+  },
+  {
    "date_added": "2026-12-03",
    "published": "2026-11-19",
    "title": "Guardrails and cost control for your agentic workloads with Amazon Redshift",
@@ -91,6 +163,15 @@
    "category": "Agentic AI",
    "url": "https://aws.amazon.com/blogs/big-data/guardrails-and-cost-control-for-your-agentic-workloads-with-amazon-redshift/",
    "summary": "AI agents are becoming major consumers of warehouse data, and two risks decide whether they reach production: excessive agency and unbounded consumption. Learn how to run agentic analytics on Amazon Redshift safely and without runaway costs, using one model..."
+  },
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-11-17",
+   "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+   "source": "Microsoft Azure",
+   "category": "Agentic AI",
+   "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+   "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads. The post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared..."
   },
   {
    "date_added": "2026-12-03",
@@ -109,6 +190,15 @@
    "category": "Agentic AI",
    "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
    "summary": "Our new integrations let AI agents reason across Oracle’s business-critical data. The post Microsoft and Oracle bring agentic AI into flow of enterprise work appeared first on Microsoft Azure Blog ."
+  },
+  {
+   "date_added": "2026-12-04",
+   "published": "2026-11-13",
+   "title": "What Is Agentic Analytics? How to Build Workflows | Snowflake",
+   "source": "Snowflake",
+   "category": "Agentic AI",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/agentic-analytics-explained",
+   "summary": "Agentic analytics uses AI agents to plan and run multistep analysis. Learn what the data layer, permissions and evaluation need to make results reliable."
   },
   {
    "date_added": "2026-08-27",
