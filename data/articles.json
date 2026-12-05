@@ -1,7 +1,25 @@
 {
- "generated": "2026-12-04T07:29:24Z",
- "count": 80,
+ "generated": "2026-12-05T19:46:57Z",
+ "count": 90,
  "articles": [
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-12-04",
+   "title": "Matching a Frontier Model at 7% of the Inference Cost",
+   "source": "O'Reilly Radar",
+   "category": "Engineering",
+   "url": "https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/",
+   "summary": "On Sierra’s τ³-Banking benchmark, Propensity Labs matched GPT-6.1 Sol’s task success rate at 7% of its inference cost at our low-budget setting. At our medium-budget setting, we matched Astra’s score at 16% of the cost. At our highest-budget setting, we beat..."
+  },
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-12-04",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "source": "Google Research",
+   "category": "Research",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "summary": "General Science"
+  },
   {
    "date_added": "2026-12-04",
    "published": "2026-12-03",
@@ -37,6 +55,15 @@
    "category": "Data",
    "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
    "summary": "Traditional semantic models bring together the tables, relationships, and metrics..."
+  },
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-12-02",
+   "title": "Snowflake and AWS: A Connected Foundation for the Agentic Enterprise",
+   "source": "Snowflake",
+   "category": "Agentic AI",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise",
+   "summary": "At AWS re:Invent 2026, Snowflake and AWS share new partner milestones, open data interoperability and Cortex AI integrations for the agentic enterprise."
   },
   {
    "date_added": "2026-12-04",
@@ -129,6 +156,33 @@
    "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way."
   },
   {
+   "date_added": "2026-12-05",
+   "published": "2026-11-23",
+   "title": "Trust AI Agents to Act: Start With Your Data Foundation",
+   "source": "Snowflake",
+   "category": "Agentic AI",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/trust-ai-agents-data-foundation",
+   "summary": "AI agents are moving from answering questions to taking action. Learn how a governed data foundation and an agentic control plane help enterprises scale AI."
+  },
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-11-23",
+   "title": "How to build and maintain an agentic evaluation",
+   "source": "Hugging Face",
+   "category": "Agentic AI",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-11-20",
+   "title": "How Standard Bank Group automates AI risk assessment for generative AI",
+   "source": "AWS Machine Learning",
+   "category": "Governance",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+   "summary": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies..."
+  },
+  {
    "date_added": "2026-12-03",
    "published": "2026-11-20",
    "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
@@ -165,6 +219,24 @@
    "summary": "AI agents are becoming major consumers of warehouse data, and two risks decide whether they reach production: excessive agency and unbounded consumption. Learn how to run agentic analytics on Amazon Redshift safely and without runaway costs, using one model..."
   },
   {
+   "date_added": "2026-12-05",
+   "published": "2026-11-18",
+   "title": "Introducing Amazon OpenSearch Memory: Persistent memory for AI agents",
+   "source": "AWS Big Data",
+   "category": "Data",
+   "url": "https://aws.amazon.com/blogs/big-data/introducing-amazon-opensearch-memory-persistent-memory-for-ai-agents/",
+   "summary": "Amazon OpenSearch Memory is now generally available. Built on Amazon OpenSearch Serverless, it adds persistent, cross-session memory to AI agents. It stores interactions as searchable events, derives memories, and retrieves relevant context, so you can give..."
+  },
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-11-18",
+   "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
+   "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate..."
+  },
+  {
    "date_added": "2026-12-04",
    "published": "2026-11-17",
    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
@@ -199,6 +271,24 @@
    "category": "Agentic AI",
    "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/agentic-analytics-explained",
    "summary": "Agentic analytics uses AI agents to plan and run multistep analysis. Learn what the data layer, permissions and evaluation need to make results reliable."
+  },
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-11-05",
+   "title": "Setting a new standard for responsible AI infrastructure",
+   "source": "OpenAI",
+   "category": "Governance",
+   "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+   "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
+  },
+  {
+   "date_added": "2026-12-05",
+   "published": "2026-11-02",
+   "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+   "source": "OpenAI",
+   "category": "Governance",
+   "url": "https://openai.com/index/dan-driscoll-joins-openai",
+   "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies."
   },
   {
    "date_added": "2026-08-27",
