@@ -1,7 +1,34 @@
 {
- "generated": "2026-12-05T19:46:57Z",
- "count": 90,
+ "generated": "2026-12-06T19:46:58Z",
+ "count": 100,
  "articles": [
+  {
+   "date_added": "2026-12-06",
+   "published": "2026-12-06",
+   "title": "Apple could build an App Store for AI agents",
+   "source": "The Verge — AI",
+   "category": "Agentic AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from..."
+  },
+  {
+   "date_added": "2026-12-06",
+   "published": "2026-12-04",
+   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+   "source": "Meta Engineering",
+   "category": "Knowledge & Semantics",
+   "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+   "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented..."
+  },
+  {
+   "date_added": "2026-12-06",
+   "published": "2026-12-04",
+   "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez"
+  },
   {
    "date_added": "2026-12-05",
    "published": "2026-12-04",
@@ -57,6 +84,24 @@
    "summary": "Traditional semantic models bring together the tables, relationships, and metrics..."
   },
   {
+   "date_added": "2026-12-06",
+   "published": "2026-12-02",
+   "title": "Partnering with Ora: The Agentic Web",
+   "source": "Sequoia Capital",
+   "category": "Agentic AI",
+   "url": "https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web",
+   "summary": "Assaf and Liad have a history of being both early and right. As they’ve grown Ora from an idea into a company, we’ve seen up close what sets them apart."
+  },
+  {
+   "date_added": "2026-12-06",
+   "published": "2026-12-02",
+   "title": "Presentation: Refreshing Stale Code Intelligence",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Jeff Smith discusses the \"intelligence gap\" in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR review fatigue, repo fingerprinting, and practical workflows for engineering leaders to..."
+  },
+  {
    "date_added": "2026-12-05",
    "published": "2026-12-02",
    "title": "Snowflake and AWS: A Connected Foundation for the Agentic Enterprise",
@@ -64,6 +109,15 @@
    "category": "Agentic AI",
    "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise",
    "summary": "At AWS re:Invent 2026, Snowflake and AWS share new partner milestones, open data interoperability and Cortex AI integrations for the agentic enterprise."
+  },
+  {
+   "date_added": "2026-12-06",
+   "published": "2026-12-01",
+   "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+   "source": "IEEE Spectrum — AI",
+   "category": "AI",
+   "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+   "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into..."
   },
   {
    "date_added": "2026-12-04",
@@ -237,6 +291,15 @@
    "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate..."
   },
   {
+   "date_added": "2026-12-06",
+   "published": "2026-11-17",
+   "title": "Introducing OpenAI for Chile",
+   "source": "OpenAI",
+   "category": "Governance",
+   "url": "https://openai.com/index/introducing-openai-for-chile",
+   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
+  },
+  {
    "date_added": "2026-12-04",
    "published": "2026-11-17",
    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
@@ -273,6 +336,24 @@
    "summary": "Agentic analytics uses AI agents to plan and run multistep analysis. Learn what the data layer, permissions and evaluation need to make results reliable."
   },
   {
+   "date_added": "2026-12-06",
+   "published": "2026-11-10",
+   "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+   "source": "Microsoft Research",
+   "category": "Agentic AI",
+   "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+   "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI..."
+  },
+  {
+   "date_added": "2026-12-06",
+   "published": "2026-11-06",
+   "title": "Measuring how AI agents handle everyday wet-lab science",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+   "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
+  },
+  {
    "date_added": "2026-12-05",
    "published": "2026-11-05",
    "title": "Setting a new standard for responsible AI infrastructure",
@@ -280,6 +361,15 @@
    "category": "Governance",
    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
    "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
+  },
+  {
+   "date_added": "2026-12-06",
+   "published": "2026-11-03",
+   "title": "The token bleed reality: Bridging the chasm from unthrottled AI adoption to sustainable AI transformation",
+   "source": "Thoughtworks",
+   "category": "AI Strategy",
+   "url": "https://www.thoughtworks.com/insights/articles/the-token-bleed-reality",
+   "summary": "The token bleed reality: Bridging the chasm from unthrottled AI adoption to sustainable AI transformation"
   },
   {
    "date_added": "2026-12-05",
