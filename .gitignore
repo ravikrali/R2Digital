@@ -12,3 +12,6 @@ __pycache__/
 .venv/
 venv/
 .claude/
+
+# Impeccable design-detector cache (local, regenerated on each run)
+.impeccable/hook.cache.json
