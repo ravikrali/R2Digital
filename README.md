@@ -18,7 +18,7 @@ daily GitHub Actions agent that curates the Industry Pulse feed.
 | `assets/css/site.css` | Whole design system — tokens, components, responsive rules |
 | `assets/js/site.js` | Nav, contact modal, form validation, **email delivery config**, toast |
 | `assets/js/news.js` | Renders the 8-card homepage strip and the archive from `data/articles.json` |
-| `assets/img/` | Logo (SVG + JPG), favicons, social share image |
+| `assets/img/` | {R2} logo (navy + reversed SVG), favicons and app icons, social share image |
 | `data/articles.csv` | **Append-only system of record** — every article the agent has surfaced |
 | `data/articles.json` | Regenerated from the CSV each run; what the browser actually fetches |
 | `scripts/fetch_news.py` | The daily agent (Python standard library only) |
