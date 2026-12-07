@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">R2 Digital</title>
+  <rect width="64" height="64" fill="#002346"/>
+  <g transform="translate(13 13) scale(.59375)"><g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M32 8 56 20 32 32 8 20Z" stroke="#FFFFFF" fill="#FFFFFF"/><path d="M8 32 32 44 56 32" stroke="#FFFFFF"/><path d="M8 44 32 56 56 44" stroke="#D93A1E"/></g></g>
+</svg>

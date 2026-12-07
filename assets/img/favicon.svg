@@ -1,13 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="R2 Digital">
-  <defs>
-    <radialGradient id="f" cx="50%" cy="44%" r="68%">
-      <stop offset="0%"   stop-color="#FFFFFF"/>
-      <stop offset="26%"  stop-color="#D7E0EA"/>
-      <stop offset="58%"  stop-color="#6E89A8"/>
-      <stop offset="100%" stop-color="#04264A"/>
-    </radialGradient>
-  </defs>
-  <rect width="64" height="64" rx="13" fill="url(#f)"/>
-  <text x="32" y="43" text-anchor="middle" fill="#052A5E"
-        font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="31" letter-spacing="-1">R2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">R2 Digital</title>
+  <rect width="64" height="64" rx="13" fill="#002346"/>
+  <g transform="translate(8 8) scale(.75)"><g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M32 8 56 20 32 32 8 20Z" stroke="#FFFFFF" fill="#FFFFFF"/><path d="M8 32 32 44 56 32" stroke="#FFFFFF"/><path d="M8 44 32 56 56 44" stroke="#D93A1E"/></g></g>
 </svg>
