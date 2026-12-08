@@ -1,7 +1,88 @@
 {
- "generated": "2026-12-06T19:46:58Z",
- "count": 100,
+ "generated": "2026-12-08T01:06:38Z",
+ "count": 110,
  "articles": [
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "Foundation first: an agentic approach to foundation model development",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+   "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "source": "AWS Machine Learning",
+   "category": "Data Governance",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "Your AI Agent Inherits Every Shortcut in Your Data Platform",
+   "source": "O'Reilly Radar",
+   "category": "Agentic AI",
+   "url": "https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/",
+   "summary": "Context is a data product now. The old discipline of trust boundaries is how you build it. Picture an AI support agent telling a customer that their card was blocked for suspicious activity. The explanation is fluent, polite, and wrong. The block was lifted..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "How to Create a Benchmark: Best Practices in the Agentic Era",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2612.05127",
+   "summary": "arXiv:2612.05127v2 Announce Type: replace Abstract: Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+   "source": "arXiv cs.AI",
+   "category": "Knowledge & Semantics",
+   "url": "https://arxiv.org/abs/2612.07423",
+   "summary": "arXiv:2612.07423v1 Announce Type: cross Abstract: Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+   "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+   "summary": "We’re excited to announce the Beta of Vector Optimization, which uses a vector index..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-07",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "source": "Google AI",
+   "category": "AI",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-12-06",
+   "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and..."
+  },
   {
    "date_added": "2026-12-06",
    "published": "2026-12-06",
@@ -271,6 +352,15 @@
    "category": "Agentic AI",
    "url": "https://aws.amazon.com/blogs/big-data/guardrails-and-cost-control-for-your-agentic-workloads-with-amazon-redshift/",
    "summary": "AI agents are becoming major consumers of warehouse data, and two risks decide whether they reach production: excessive agency and unbounded consumption. Learn how to run agentic analytics on Amazon Redshift safely and without runaway costs, using one model..."
+  },
+  {
+   "date_added": "2026-12-08",
+   "published": "2026-11-18",
+   "title": "Managing frontier AI risk: From training to deployment",
+   "source": "OpenAI",
+   "category": "Governance",
+   "url": "https://openai.com/index/managing-frontier-ai-risk",
+   "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
   },
   {
    "date_added": "2026-12-05",
