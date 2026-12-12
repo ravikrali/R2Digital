@@ -1,7 +1,70 @@
 {
- "generated": "2026-12-11T05:09:46Z",
- "count": 130,
+ "generated": "2026-12-12T04:58:45Z",
+ "count": 140,
  "articles": [
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-11",
+   "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+   "source": "arXiv cs.AI",
+   "category": "Research",
+   "url": "https://arxiv.org/abs/2612.17026",
+   "summary": "arXiv:2612.17026v1 Announce Type: new Abstract: We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MNRL EmbeddingGemma checkpoint, trained..."
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-11",
+   "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance",
+   "source": "arXiv cs.AI",
+   "category": "Data Governance",
+   "url": "https://arxiv.org/abs/2612.16198",
+   "summary": "arXiv:2612.16198v1 Announce Type: cross Abstract: The shift from reactive Generative AI models to autonomous Agentic AI offers a fundamental change in Information Systems practice. This is also adopted in high-stakes Financial Risk Compliance operations that..."
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-11",
+   "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Governance",
+   "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi"
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-11",
+   "title": "Cut Enterprise AI Agent Costs Without Moving Data | Snowflake",
+   "source": "Snowflake",
+   "category": "Agentic AI",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/lower-ai-agent-costs-snowflake-aible",
+   "summary": "In an Aible lab test conducted in Snowflake, an Aible MVA agent ran the same analytics task at a fraction of an autonomous agent’s cost, and the raw data stayed in Snowflake."
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-11",
+   "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
+   "source": "AWS Big Data",
+   "category": "Data",
+   "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
+   "summary": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%. This post covers why large-scale vector data is costly, how cost-optimized vector storage keeps searches fast and..."
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-10",
+   "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+   "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause..."
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-10",
+   "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
+   "source": "SAP News",
+   "category": "AI Strategy",
+   "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+   "summary": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our researchers are advancing enterprise AI."
+  },
   {
    "date_added": "2026-12-11",
    "published": "2026-12-10",
@@ -163,6 +226,15 @@
    "category": "AI",
    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
    "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by..."
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-12-07",
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post..."
   },
   {
    "date_added": "2026-12-10",
@@ -624,6 +696,15 @@
    "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
   },
   {
+   "date_added": "2026-12-12",
+   "published": "2026-11-03",
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "source": "Google DeepMind",
+   "category": "Agentic AI",
+   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles."
+  },
+  {
    "date_added": "2026-12-06",
    "published": "2026-11-03",
    "title": "The token bleed reality: Bridging the chasm from unthrottled AI adoption to sustainable AI transformation",
@@ -649,6 +730,15 @@
    "category": "Governance",
    "url": "https://openai.com/index/dan-driscoll-joins-openai",
    "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies."
+  },
+  {
+   "date_added": "2026-12-12",
+   "published": "2026-10-14",
+   "title": "The EU’s next chapter in AI is agentic",
+   "source": "OpenAI",
+   "category": "Agentic AI",
+   "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+   "summary": "New analysis shows how agentic AI adoption is growing across EU enterprises and small businesses—and where deeper use could unlock more value."
   },
   {
    "date_added": "2026-08-27",
