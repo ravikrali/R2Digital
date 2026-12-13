@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-12T04:58:45Z",
- "count": 140,
+ "generated": "2026-12-13T03:45:57Z",
+ "count": 150,
  "articles": [
+  {
+   "date_added": "2026-12-13",
+   "published": "2026-12-12",
+   "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+   "source": "IEEE Spectrum — AI",
+   "category": "AI",
+   "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+   "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful..."
+  },
   {
    "date_added": "2026-12-12",
    "published": "2026-12-11",
@@ -46,6 +55,15 @@
    "category": "Data",
    "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
    "summary": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%. This post covers why large-scale vector data is costly, how cost-optimized vector storage keeps searches fast and..."
+  },
+  {
+   "date_added": "2026-12-13",
+   "published": "2026-12-10",
+   "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+   "source": "AWS Machine Learning",
+   "category": "Data Governance",
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+   "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already..."
   },
   {
    "date_added": "2026-12-12",
@@ -129,6 +147,15 @@
    "summary": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and..."
   },
   {
+   "date_added": "2026-12-13",
+   "published": "2026-12-09",
+   "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+   "source": "Cloudflare",
+   "category": "Cloud & Platform",
+   "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+   "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale."
+  },
+  {
    "date_added": "2026-12-11",
    "published": "2026-12-09",
    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
@@ -210,6 +237,24 @@
    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
   },
   {
+   "date_added": "2026-12-13",
+   "published": "2026-12-08",
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the..."
+  },
+  {
+   "date_added": "2026-12-13",
+   "published": "2026-12-08",
+   "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails..."
+  },
+  {
    "date_added": "2026-12-10",
    "published": "2026-12-08",
    "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
@@ -226,6 +271,15 @@
    "category": "AI",
    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
    "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by..."
+  },
+  {
+   "date_added": "2026-12-13",
+   "published": "2026-12-07",
+   "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "url": "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/",
+   "summary": "With Amazon Redshift data sharing, you can isolate a workload onto its own consumer warehouse, but sizing that consumer is guesswork. The new datashare mode in NodeConfigCompare, part of Amazon Redshift Test Drive, replays your real workload against multiple..."
   },
   {
    "date_added": "2026-12-12",
@@ -336,6 +390,15 @@
    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from..."
   },
   {
+   "date_added": "2026-12-13",
+   "published": "2026-12-04",
+   "title": "Escaping the \"large language molasses\" of the agentic web",
+   "source": "Stack Overflow Blog",
+   "category": "Agentic AI",
+   "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+   "summary": "Ryan chats with Dr. Robert “Bobby” Blumofe, CTO at Akamai, about preventing the agentic web from slowing down into large language molasses; why distributing inference across the core, edge, and device requires more than just GPUs; and why we need to design..."
+  },
+  {
    "date_added": "2026-12-06",
    "published": "2026-12-04",
    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
@@ -406,6 +469,15 @@
    "category": "Data",
    "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
    "summary": "Traditional semantic models bring together the tables, relationships, and metrics..."
+  },
+  {
+   "date_added": "2026-12-13",
+   "published": "2026-12-02",
+   "title": "The demand for frontier intelligence",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
   },
   {
    "date_added": "2026-12-06",
@@ -678,6 +750,15 @@
    "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI..."
   },
   {
+   "date_added": "2026-12-13",
+   "published": "2026-11-09",
+   "title": "CodeRabbit scales agentic software development and ships 20x more",
+   "source": "OpenAI",
+   "category": "Agentic AI",
+   "url": "https://openai.com/index/coderabbit-codex-daybreak",
+   "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team."
+  },
+  {
    "date_added": "2026-12-06",
    "published": "2026-11-06",
    "title": "Measuring how AI agents handle everyday wet-lab science",
@@ -730,6 +811,15 @@
    "category": "Governance",
    "url": "https://openai.com/index/dan-driscoll-joins-openai",
    "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies."
+  },
+  {
+   "date_added": "2026-12-13",
+   "published": "2026-10-16",
+   "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+   "source": "Google Research",
+   "category": "Research",
+   "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+   "summary": "General Science"
   },
   {
    "date_added": "2026-12-12",
