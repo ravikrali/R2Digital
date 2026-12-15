@@ -1,7 +1,88 @@
 {
- "generated": "2026-12-14T03:05:25Z",
- "count": 160,
+ "generated": "2026-12-15T09:21:23Z",
+ "count": 170,
  "articles": [
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-15",
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be..."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "AWS has open-sourced the Agent Tokenomics Framework, a reference implementation for controlling the token cost of multi-agent applications on Amazon Bedrock AgentCore. By Daniel Dominguez"
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+   "source": "Meta Engineering",
+   "category": "Data Engineering",
+   "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+   "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to..."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+   "source": "Meta Engineering",
+   "category": "Governance",
+   "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+   "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy..."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "source": "The Verge — AI",
+   "category": "Agentic AI",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year..."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "Is insurance the answer?",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+   "source": "IEEE Spectrum — AI",
+   "category": "AI",
+   "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+   "summary": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent Van Gogh’s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushstrokes the artist used across the..."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+   "source": "IEEE Spectrum — AI",
+   "category": "AI",
+   "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+   "summary": "During last October’s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy updates from other banks and financial..."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-14",
+   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+   "source": "Microsoft Research",
+   "category": "Governance",
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+   "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that..."
+  },
   {
    "date_added": "2026-12-13",
    "published": "2026-12-12",
@@ -64,6 +145,15 @@
    "category": "Data",
    "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
    "summary": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%. This post covers why large-scale vector data is costly, how cost-optimized vector storage keeps searches fast and..."
+  },
+  {
+   "date_added": "2026-12-15",
+   "published": "2026-12-10",
+   "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+   "source": "AWS Machine Learning",
+   "category": "Data Engineering",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+   "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon..."
   },
   {
    "date_added": "2026-12-14",
