@@ -1,7 +1,70 @@
 {
- "generated": "2026-12-15T09:21:23Z",
- "count": 170,
+ "generated": "2026-12-16T05:30:00Z",
+ "count": 180,
  "articles": [
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-15",
+   "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
+   "source": "AWS Big Data",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
+   "summary": "See what an AI agent did and why, alongside your service logs and traces. The Amazon OpenSearch Service optimized engine stores OpenTelemetry spans in columnar form and answers analytics and text-search questions with PPL or SQL. This post queries agent..."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-15",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "source": "OpenAI",
+   "category": "Agentic AI",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-15",
+   "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+   "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five..."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-15",
+   "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+   "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next..."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-15",
+   "title": "How EOS built an AI agent for field service",
+   "source": "Databricks",
+   "category": "Agentic AI",
+   "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+   "summary": "When an EOS machine goes down at a customer site, the fix has often been found before,..."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-15",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "source": "Hugging Face",
+   "category": "AI",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-15",
+   "title": "Fragments: December 15",
+   "source": "Martin Fowler",
+   "category": "Agentic AI",
+   "url": "https://martinfowler.com/fragments/2026-12-15.html",
+   "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic..."
+  },
   {
    "date_added": "2026-12-15",
    "published": "2026-12-15",
@@ -10,6 +73,33 @@
    "category": "AI",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be..."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-14",
+   "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "url": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+   "summary": "Since launching Lakehouse//RT at Data + AI Summit 2026, over 1,000 organizations..."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-14",
+   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+   "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
+  },
+  {
+   "date_added": "2026-12-16",
+   "published": "2026-12-14",
+   "title": "The path from AI spend to AI value runs through your infrastructure",
+   "source": "Microsoft Azure",
+   "category": "Cloud & Platform",
+   "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+   "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog ."
   },
   {
    "date_added": "2026-12-15",
