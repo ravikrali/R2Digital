@@ -1,7 +1,97 @@
 {
- "generated": "2026-12-16T05:30:00Z",
- "count": 180,
+ "generated": "2026-12-17T17:32:51Z",
+ "count": 190,
  "articles": [
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-17",
+   "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+   "source": "arXiv cs.AI",
+   "category": "Governance",
+   "url": "https://arxiv.org/abs/2612.26529",
+   "summary": "arXiv:2612.26529v1 Announce Type: new Abstract: Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-17",
+   "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2506.21931",
+   "summary": "arXiv:2506.21931v3 Announce Type: replace-cross Abstract: Retrieval-Augmented Generation (RAG) can improve recommendation by adding external context to large language model (LLM) prompts, but existing approaches rely on static retrieval heuristics that miss..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-17",
+   "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+   "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-17",
+   "title": "A Framework for Anonymizing Unstructured Data",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+   "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-16",
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-16",
+   "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+   "source": "Databricks",
+   "category": "AI Strategy",
+   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "summary": "The gap in enterprise AI isn't model intelligence — it's business context. Models..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-16",
+   "title": "Multimodal Data Belongs in Your Open Lakehouse",
+   "source": "Snowflake",
+   "category": "Data Engineering",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/multimodal-data-open-lakehouse",
+   "summary": "Snowflake brings documents, images, audio and video into a governed multimodal lakehouse, with FILE and VECTOR types now in preview for Iceberg tables."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-16",
+   "title": "Weight-Space Programming: Can AI Agents Improve Without Training?",
+   "source": "O'Reilly Radar",
+   "category": "Engineering",
+   "url": "https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/",
+   "summary": "There has been a lot of noise around weight-space programming (WSP) lately. I admit the idea sounds almost too good if you have spent years fighting optimizers and gradient descent. Take a highly capable reasoning model, let it read the weights of another..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-16",
+   "title": "Making data security an advantage in the AI era",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they..."
+  },
+  {
+   "date_added": "2026-12-17",
+   "published": "2026-12-16",
+   "title": "Presentation: Reliable Retrieval for Production AI Systems",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to..."
+  },
   {
    "date_added": "2026-12-16",
    "published": "2026-12-15",
