@@ -1,7 +1,88 @@
 {
- "generated": "2026-12-17T17:32:51Z",
- "count": 190,
+ "generated": "2026-12-18T17:16:00Z",
+ "count": 200,
  "articles": [
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-18",
+   "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2612.27806",
+   "summary": "arXiv:2612.27806v1 Announce Type: cross Abstract: Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized..."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-18",
+   "title": "Adopting AI Technologies without Traps: A Multi-Agent Reinforcement Learning Framework",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2611.30200",
+   "summary": "arXiv:2611.30200v2 Announce Type: replace Abstract: AI technologies and AI agents play increasingly important roles in human society, including in education, economics, and research. Adopting AI technologies can bring immediate, and sometimes tremendous..."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-18",
+   "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi"
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-18",
+   "title": "Keeping the Exit Open: An Architecture of Trust for AI Agents",
+   "source": "O'Reilly Radar",
+   "category": "Engineering",
+   "url": "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
+   "summary": "Openness has come back and driven a new wave of innovation every time dominant platforms lock things down. With AI agents acting as gatekeepers between people and every market, the next wave may not arrive on its own. It needs to be designed and built..."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-18",
+   "title": "Campaign Performance Data Product with Snowpark Python",
+   "source": "Snowflake",
+   "category": "Data",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/campaign-performance-data-product-snowflake-coco-python",
+   "summary": "Use Snowflake CoCo and Snowpark Python to turn raw ad events into a daily campaign performance table with tested rules for conversions and attribution."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-17",
+   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+   "source": "AWS Machine Learning",
+   "category": "Data Engineering",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+   "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of..."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-17",
+   "title": "Where to split large models across GPU nodes, Part 2: Inference",
+   "source": "AWS Machine Learning",
+   "category": "Data Engineering",
+   "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+   "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it..."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-17",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "source": "Google AI",
+   "category": "AI",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-17",
+   "title": "Multi-Agent AI Architecture: How Agentforce Balances Intelligence, Latency, and Security",
+   "source": "Salesforce Engineering",
+   "category": "Agentic AI",
+   "url": "https://engineering.salesforce.com/multi-agent-ai-architecture-how-agentforce-balances-intelligence-latency-and-security/",
+   "summary": "Applying traditional microservices decomposition patterns naively to multi-agent systems can lead to unexpected problems. It can turn a 5-second operation into a 10-second operation. In Agentforce Engineering, our work with early adopters revealed challenges..."
+  },
   {
    "date_added": "2026-12-17",
    "published": "2026-12-17",
@@ -37,6 +118,15 @@
    "category": "Engineering",
    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
    "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an..."
+  },
+  {
+   "date_added": "2026-12-18",
+   "published": "2026-12-16",
+   "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions..."
   },
   {
    "date_added": "2026-12-17",
