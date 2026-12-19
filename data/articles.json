@@ -1,7 +1,70 @@
 {
- "generated": "2026-12-18T17:16:00Z",
- "count": 200,
+ "generated": "2026-12-19T16:25:06Z",
+ "count": 210,
  "articles": [
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-18",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and..."
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-18",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "source": "Google AI",
+   "category": "Agentic AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-18",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get..."
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-18",
+   "title": "From better models to faster inference with Etched",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-18",
+   "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+   "source": "Stack Overflow Blog",
+   "category": "Engineering",
+   "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-18",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "source": "Hugging Face",
+   "category": "Agentic AI",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-18",
+   "title": "AI Data Security: Prevention and Recovery Controls",
+   "source": "Snowflake",
+   "category": "Data",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-data-security-prevention-recovery-controls",
+   "summary": "Learn how Snowflake strengthens AI data security with Data Movement Policies, Multi-Party Approval and immutable backups that resist admin compromise."
+  },
   {
    "date_added": "2026-12-18",
    "published": "2026-12-18",
@@ -46,6 +109,24 @@
    "category": "Data",
    "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/campaign-performance-data-product-snowflake-coco-python",
    "summary": "Use Snowflake CoCo and Snowpark Python to turn raw ad events into a daily campaign performance table with tested rules for conversions and attribution."
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-17",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "source": "Hugging Face",
+   "category": "AI",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-17",
+   "title": "From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio",
+   "source": "SAP News",
+   "category": "AI Strategy",
+   "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/",
+   "summary": "Advanced Success Plan customers now have access to 17 AI services spanning the full life cycle."
   },
   {
    "date_added": "2026-12-18",
@@ -118,6 +199,15 @@
    "category": "Engineering",
    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
    "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an..."
+  },
+  {
+   "date_added": "2026-12-19",
+   "published": "2026-12-16",
+   "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and..."
   },
   {
    "date_added": "2026-12-18",
