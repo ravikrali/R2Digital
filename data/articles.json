@@ -1,7 +1,43 @@
 {
- "generated": "2026-12-19T16:25:06Z",
- "count": 210,
+ "generated": "2026-12-20T16:41:17Z",
+ "count": 220,
  "articles": [
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-18",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+  },
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-18",
+   "title": "The shocking methane math of the data center boom",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+   "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide..."
+  },
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-18",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  },
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-18",
+   "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+   "summary": "We're excited to announce the general availability of Search Optimization. It speeds..."
+  },
   {
    "date_added": "2026-12-19",
    "published": "2026-12-18",
@@ -111,6 +147,42 @@
    "summary": "Use Snowflake CoCo and Snowpark Python to turn raw ad events into a daily campaign performance table with tested rules for conversions and attribution."
   },
   {
+   "date_added": "2026-12-20",
+   "published": "2026-12-17",
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+   "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power."
+  },
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-17",
+   "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+   "source": "Microsoft Azure",
+   "category": "Cloud & Platform",
+   "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+   "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog ."
+  },
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-17",
+   "title": "Inside the Amazon OpenSearch Service optimized engine",
+   "source": "AWS Big Data",
+   "category": "Data",
+   "url": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/",
+   "summary": "In July 2026, Amazon OpenSearch Service introduced the optimized engine, a columnar way to store and query logs. This post follows one log line through it: how the engine keeps data in Parquet and Lucene, how indexing and querying work, and how the same..."
+  },
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-17",
+   "title": "Why is the world so worried about China’s control of rare earths?",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+   "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order..."
+  },
+  {
    "date_added": "2026-12-19",
    "published": "2026-12-17",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -201,6 +273,15 @@
    "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an..."
   },
   {
+   "date_added": "2026-12-20",
+   "published": "2026-12-16",
+   "title": "Trust in Depth at work: Let agents do more, on your terms",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+   "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and..."
+  },
+  {
    "date_added": "2026-12-19",
    "published": "2026-12-16",
    "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
@@ -271,6 +352,15 @@
    "category": "Agentic AI",
    "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
    "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to..."
+  },
+  {
+   "date_added": "2026-12-20",
+   "published": "2026-12-15",
+   "title": "Harness engineering in practice: moving Deep Insight from development to production",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+   "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code..."
   },
   {
    "date_added": "2026-12-16",
