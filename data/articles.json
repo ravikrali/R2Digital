@@ -1,7 +1,88 @@
 {
- "generated": "2026-12-21T20:42:11Z",
- "count": 230,
+ "generated": "2026-12-22T18:39:12Z",
+ "count": 240,
  "articles": [
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-22",
+   "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
+   "source": "arXiv cs.AI",
+   "category": "Knowledge & Semantics",
+   "url": "https://arxiv.org/abs/2612.33760",
+   "summary": "arXiv:2612.33760v1 Announce Type: new Abstract: Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence..."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-22",
+   "title": "MedMASLab: A Unified Orchestration Framework for Benchmarking Multimodal Medical Multi-Agent Systems",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2603.09909",
+   "summary": "arXiv:2603.09909v3 Announce Type: replace Abstract: While Multi-Agent Systems (MAS) show potential for complex clinical decision support, the field remains hindered by architectural fragmentation and the lack of standardized multimodal integration. Current..."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-22",
+   "title": "AI in science: 5 existential questions, answered",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study..."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-22",
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "source": "Cloudflare",
+   "category": "Agentic AI",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-22",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-21",
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version..."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-21",
+   "title": "AI Agent Platforms: Building Agents Is Easy. Running Them in Production Takes a Platform",
+   "source": "Salesforce Engineering",
+   "category": "Agentic AI",
+   "url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/",
+   "summary": "Most capable engineering teams can now build a working AI agent. Give them a model API and a few days, and they will produce an impressive demo. Coding agents such as Claude Code compress that further: one engineer can scaffold, connect and iterate on a..."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-21",
+   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud..."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-21",
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us..."
+  },
   {
    "date_added": "2026-12-21",
    "published": "2026-12-21",
@@ -442,6 +523,15 @@
    "category": "Agentic AI",
    "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
    "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to..."
+  },
+  {
+   "date_added": "2026-12-22",
+   "published": "2026-12-15",
+   "title": "Governing AI agents in financial services",
+   "source": "Thoughtworks",
+   "category": "Architecture",
+   "url": "https://www.thoughtworks.com/insights/blog/compliance/governing-ai-agents-financial-services",
+   "summary": "Governing AI agents in financial services"
   },
   {
    "date_added": "2026-12-20",
