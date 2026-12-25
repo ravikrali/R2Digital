@@ -1,7 +1,52 @@
 {
- "generated": "2026-12-24T18:12:27Z",
- "count": 260,
+ "generated": "2026-12-25T18:13:46Z",
+ "count": 270,
  "articles": [
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-25",
+   "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2612.39079",
+   "summary": "arXiv:2612.39079v1 Announce Type: cross Abstract: Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static..."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-25",
+   "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+   "source": "arXiv cs.AI",
+   "category": "Knowledge & Semantics",
+   "url": "https://arxiv.org/abs/2612.37956",
+   "summary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live..."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-25",
+   "title": "A Markdown file isn’t a guardrail",
+   "source": "Stack Overflow Blog",
+   "category": "Governance",
+   "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+   "summary": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-24",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "source": "TechCrunch — AI",
+   "category": "AI",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-24",
+   "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Data Engineering",
+   "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone"
+  },
   {
    "date_added": "2026-12-24",
    "published": "2026-12-24",
@@ -120,6 +165,24 @@
    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and..."
   },
   {
+   "date_added": "2026-12-25",
+   "published": "2026-12-22",
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+   "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and..."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-22",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable..."
+  },
+  {
    "date_added": "2026-12-24",
    "published": "2026-12-22",
    "title": "Bringing real-time security oversight to AI agents",
@@ -199,6 +262,24 @@
    "category": "Research",
    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
    "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-21",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-21",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
   },
   {
    "date_added": "2026-12-23",
@@ -622,6 +703,15 @@
    "category": "Engineering",
    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
    "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an..."
+  },
+  {
+   "date_added": "2026-12-25",
+   "published": "2026-12-16",
+   "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+   "source": "Microsoft Azure",
+   "category": "Cloud & Platform",
+   "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+   "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can..."
   },
   {
    "date_added": "2026-12-20",
