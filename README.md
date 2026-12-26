@@ -15,6 +15,7 @@ daily GitHub Actions agent that curates the Industry Pulse feed.
 | `index.html` | Landing page — hero, services, approach, insights, Industry Pulse, about, CTA |
 | `articles.html` | Full Industry Pulse archive, grouped by publication date, filterable and searchable |
 | `404.html` | Not-found page |
+| `assets/video/` | Landing-page film (1080p, 720p for phones, poster); player in `assets/js/film.js` |
 | `assets/css/site.css` | Whole design system — tokens, components, responsive rules |
 | `assets/js/site.js` | Nav, contact modal, form validation, **email delivery config**, toast |
 | `assets/js/news.js` | Renders the 8-card homepage strip and the archive from `data/articles.json` |
