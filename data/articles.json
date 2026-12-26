@@ -1,7 +1,34 @@
 {
- "generated": "2026-12-25T18:13:46Z",
- "count": 270,
+ "generated": "2026-12-26T17:14:04Z",
+ "count": 280,
  "articles": [
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-26",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+   "source": "arXiv cs.AI",
+   "category": "Agentic AI",
+   "url": "https://arxiv.org/abs/2609.35806",
+   "summary": "arXiv:2609.35806v2 Announce Type: replace-cross Abstract: Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework..."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-26",
+   "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+   "source": "arXiv cs.AI",
+   "category": "Governance",
+   "url": "https://arxiv.org/abs/2612.40308",
+   "summary": "arXiv:2612.40308v1 Announce Type: new Abstract: Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts..."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-26",
+   "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM..."
+  },
   {
    "date_added": "2026-12-25",
    "published": "2026-12-25",
@@ -73,6 +100,24 @@
    "category": "AI",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what..."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-23",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "source": "AWS Machine Learning",
+   "category": "Knowledge & Semantics",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in..."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-23",
+   "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+   "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role."
   },
   {
    "date_added": "2026-12-24",
@@ -163,6 +208,15 @@
    "category": "AI",
    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and..."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-22",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic..."
   },
   {
    "date_added": "2026-12-25",
@@ -435,6 +489,15 @@
    "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone"
   },
   {
+   "date_added": "2026-12-26",
+   "published": "2026-12-18",
+   "title": "This Week in AI: The Growing Burden of Responsibility",
+   "source": "O'Reilly Radar",
+   "category": "Engineering",
+   "url": "https://www.oreilly.com/radar/this-week-in-ai-the-growing-burden-of-responsibility/",
+   "summary": "As AI systems handle increasingly complex tasks and gain access to additional tools and data, their mistakes can become more costly. Meanwhile, some frontier model developers are reconsidering the pace of AI research and development. In our final episode of..."
+  },
+  {
    "date_added": "2026-12-20",
    "published": "2026-12-18",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -577,6 +640,24 @@
    "category": "Data",
    "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/campaign-performance-data-product-snowflake-coco-python",
    "summary": "Use Snowflake CoCo and Snowpark Python to turn raw ad events into a daily campaign performance table with tested rules for conversions and attribution."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-17",
+   "title": "Global post-election report",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/global-post-election-report",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-17",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
   },
   {
    "date_added": "2026-12-20",
@@ -883,6 +964,15 @@
    "category": "AI",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be..."
+  },
+  {
+   "date_added": "2026-12-26",
+   "published": "2026-12-14",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "source": "NVIDIA",
+   "category": "AI",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical..."
   },
   {
    "date_added": "2026-12-16",
