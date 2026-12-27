@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-26T17:14:04Z",
- "count": 280,
+ "generated": "2026-12-27T17:42:36Z",
+ "count": 290,
  "articles": [
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-12-26",
+   "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM..."
+  },
   {
    "date_added": "2026-12-26",
    "published": "2026-12-26",
@@ -28,6 +37,15 @@
    "category": "Engineering",
    "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
    "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM..."
+  },
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-12-25",
+   "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance..."
   },
   {
    "date_added": "2026-12-25",
@@ -100,6 +118,15 @@
    "category": "AI",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what..."
+  },
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-12-23",
+   "title": "Animating worlds",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
   },
   {
    "date_added": "2026-12-26",
@@ -210,6 +237,24 @@
    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and..."
   },
   {
+   "date_added": "2026-12-27",
+   "published": "2026-12-22",
+   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+   "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every..."
+  },
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-12-22",
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions..."
+  },
+  {
    "date_added": "2026-12-26",
    "published": "2026-12-22",
    "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
@@ -316,6 +361,15 @@
    "category": "Research",
    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
    "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation."
+  },
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-12-21",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "source": "Google AI",
+   "category": "AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
   },
   {
    "date_added": "2026-12-25",
@@ -642,6 +696,24 @@
    "summary": "Use Snowflake CoCo and Snowpark Python to turn raw ad events into a daily campaign performance table with tested rules for conversions and attribution."
   },
   {
+   "date_added": "2026-12-27",
+   "published": "2026-12-17",
+   "title": "Ericsson and Snowflake: Unlock the Value of Telecom Data",
+   "source": "Snowflake",
+   "category": "Data",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ericsson-snowflake-telecom-data",
+   "summary": "See how Ericsson Telco DataOps Platform and Snowflake turn fragmented telecom data into governed data products for analytics, AI and autonomous networks."
+  },
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-12-17",
+   "title": "Spec-driven development with AWS: Turning AI coming speed into business value",
+   "source": "Thoughtworks",
+   "category": "Architecture",
+   "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/spec-driven-development-with-aws--turning-ai-coming-speed-into-b",
+   "summary": "Spec-driven development with AWS: Turning AI coming speed into business value"
+  },
+  {
    "date_added": "2026-12-26",
    "published": "2026-12-17",
    "title": "Global post-election report",
@@ -784,6 +856,15 @@
    "category": "Engineering",
    "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
    "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an..."
+  },
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-12-16",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
   },
   {
    "date_added": "2026-12-25",
@@ -1927,6 +2008,15 @@
    "category": "AI",
    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
    "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
+  },
+  {
+   "date_added": "2026-12-27",
+   "published": "2026-11-05",
+   "title": "The Data Product Platform Navigator",
+   "source": "Martin Fowler",
+   "category": "Data Governance",
+   "url": "https://martinfowler.com/articles/data-product-platform-nav.html",
+   "summary": "Many organizations adopting data mesh and data products face a common challenge. They may be tasked with building a self-service platform for data products and data mesh from scratch, or they may have an existing platform that suffers from low adoption..."
   },
   {
    "date_added": "2026-12-05",
