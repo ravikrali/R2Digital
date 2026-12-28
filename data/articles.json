@@ -1,7 +1,61 @@
 {
- "generated": "2026-12-27T17:42:36Z",
- "count": 290,
+ "generated": "2026-12-28T21:54:13Z",
+ "count": 300,
  "articles": [
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-28",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems..."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-28",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a..."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-28",
+   "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
+   "source": "AWS Big Data",
+   "category": "Data Governance",
+   "url": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/",
+   "summary": "Learn how to deploy an Amazon CloudWatch dashboard and alarms that give you early visibility into the health of your Amazon MWAA metadata database, so you can catch connection spikes and memory pressure before they cascade into environment outages."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-28",
+   "title": "Astryx: Building a Design System With the Community",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In..."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-28",
+   "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+   "source": "Stack Overflow Blog",
+   "category": "Agentic AI",
+   "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+   "summary": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-28",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "source": "Google AI",
+   "category": "AI",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+  },
   {
    "date_added": "2026-12-27",
    "published": "2026-12-26",
@@ -235,6 +289,15 @@
    "category": "AI",
    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and..."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-22",
+   "title": "AI agents are asking questions about their consciousness",
+   "source": "TechCrunch — AI",
+   "category": "AI",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
   },
   {
    "date_added": "2026-12-27",
@@ -1164,6 +1227,24 @@
    "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful..."
   },
   {
+   "date_added": "2026-12-28",
+   "published": "2026-12-11",
+   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+   "source": "Microsoft Research",
+   "category": "Research",
+   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+   "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on..."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-12-11",
+   "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
+   "source": "AWS Big Data",
+   "category": "Data",
+   "url": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+   "summary": "Amazon Redshift now supports querying historical data in Apache Iceberg tables with the AS OF TIMESTAMP clause. This post explains how Iceberg time travel works in Amazon Redshift and walks through use cases including week-over-week trend analysis, recovering..."
+  },
+  {
    "date_added": "2026-12-14",
    "published": "2026-12-11",
    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
@@ -1972,6 +2053,15 @@
    "category": "Agentic AI",
    "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
    "summary": "Our new integrations let AI agents reason across Oracle’s business-critical data. The post Microsoft and Oracle bring agentic AI into flow of enterprise work appeared first on Microsoft Azure Blog ."
+  },
+  {
+   "date_added": "2026-12-28",
+   "published": "2026-11-13",
+   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/business/customer-stories/shield",
+   "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
   },
   {
    "date_added": "2026-12-04",
