@@ -1,7 +1,61 @@
 {
- "generated": "2026-12-28T21:54:13Z",
- "count": 300,
+ "generated": "2026-12-29T19:31:38Z",
+ "count": 310,
  "articles": [
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-29",
+   "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Knowledge & Semantics",
+   "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental..."
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-29",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent..."
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-29",
+   "title": "60 of our biggest announcements in 2026",
+   "source": "Google AI",
+   "category": "AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-29",
+   "title": "The latest AI news we announced in December 2026",
+   "source": "Google AI",
+   "category": "AI",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "summary": "Here are Google’s latest AI updates from December 2026"
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-29",
+   "title": "The results of the 2026 Developer Survey are here!",
+   "source": "Stack Overflow Blog",
+   "category": "Engineering",
+   "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+   "summary": "Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more."
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-28",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on..."
+  },
   {
    "date_added": "2026-12-28",
    "published": "2026-12-28",
@@ -1299,6 +1353,33 @@
    "summary": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%. This post covers why large-scale vector data is costly, how cost-optimized vector storage keeps searches fast and..."
   },
   {
+   "date_added": "2026-12-29",
+   "published": "2026-12-10",
+   "title": "Transform data lakes in place with Amazon Redshift and Apache Iceberg v3",
+   "source": "AWS Big Data",
+   "category": "Data",
+   "url": "https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/",
+   "summary": "Amazon Redshift now supports Apache Iceberg v3, so you can evolve, track, and update open data lake tables in place with SQL. This post walks through default column values, row lineage, and deletion vectors, and shows how to read the same tables from engines..."
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-10",
+   "title": "Honoring human rights defenders",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-10",
+   "title": "Reconstructing molecular structures with AI",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+  },
+  {
    "date_added": "2026-12-15",
    "published": "2026-12-10",
    "title": "Build conversational voice agents on WebRTC with Amazon IVS",
@@ -1792,6 +1873,15 @@
    "category": "Agentic AI",
    "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise",
    "summary": "At AWS re:Invent 2026, Snowflake and AWS share new partner milestones, open data interoperability and Cortex AI integrations for the agentic enterprise."
+  },
+  {
+   "date_added": "2026-12-29",
+   "published": "2026-12-01",
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "source": "NVIDIA",
+   "category": "AI",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and..."
   },
   {
    "date_added": "2026-12-06",
