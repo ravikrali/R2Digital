@@ -1,7 +1,70 @@
 {
- "generated": "2026-12-29T19:31:38Z",
- "count": 310,
+ "generated": "2026-12-30T23:19:56Z",
+ "count": 320,
  "articles": [
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-30",
+   "title": "When can an AI agent benefit from a Lakehouse?",
+   "source": "AWS Big Data",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/",
+   "summary": "AI agents are changing how enterprises use their data, raising a practical architecture question: when does an AI agent need a lakehouse? This post presents a decision framework, working backward from a real insurance use case, for when an agent can read..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-30",
+   "title": "Query Atlan metadata using catalog federation in AWS Glue Data Catalog",
+   "source": "AWS Big Data",
+   "category": "Data Governance",
+   "url": "https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/",
+   "summary": "Many customers run analytics on AWS while keeping metadata and governance in Atlan. This post shows how AWS Glue Data Catalog catalog federation lets you query Atlan-registered Apache Iceberg tables from Amazon Athena without copying metadata, and walks..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-30",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-30",
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-30",
+   "title": "Job titles of the future: Neural implant trainer",
+   "source": "MIT Technology Review",
+   "category": "AI",
+   "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-30",
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "source": "WIRED — AI",
+   "category": "AI",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-29",
+   "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+   "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures..."
+  },
   {
    "date_added": "2026-12-29",
    "published": "2026-12-29",
@@ -1486,6 +1549,33 @@
    "category": "Data",
    "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
    "summary": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-09",
+   "title": "Battery Life Engineering for AI Glasses",
+   "source": "Meta Engineering",
+   "category": "Engineering",
+   "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+   "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-09",
+   "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+   "source": "Microsoft Azure",
+   "category": "Cloud & Platform",
+   "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+   "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and..."
+  },
+  {
+   "date_added": "2026-12-30",
+   "published": "2026-12-09",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return."
   },
   {
    "date_added": "2026-12-13",
