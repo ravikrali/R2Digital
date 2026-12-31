@@ -1,7 +1,79 @@
 {
- "generated": "2026-12-30T23:19:56Z",
- "count": 320,
+ "generated": "2026-12-31T19:24:42Z",
+ "count": 330,
  "articles": [
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-31",
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "summary": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability..."
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-31",
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+   "source": "AWS Machine Learning",
+   "category": "Agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+   "summary": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic..."
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-31",
+   "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Agentic AI",
+   "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents..."
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-31",
+   "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi"
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-31",
+   "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors."
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-31",
+   "title": "Open-weight AI models in software delivery",
+   "source": "Thoughtworks",
+   "category": "Architecture",
+   "url": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery",
+   "summary": "Open-weight AI models in software delivery"
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-30",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "source": "Hugging Face",
+   "category": "Agentic AI",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": ""
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-30",
+   "title": "Amazon S3 Tables as a cold tier for Amazon OpenSearch Service",
+   "source": "AWS Big Data",
+   "category": "Data",
+   "url": "https://aws.amazon.com/blogs/big-data/amazon-s3-tables-as-a-cold-tier-for-amazon-opensearch-service/",
+   "summary": "Amazon OpenSearch Service can now publish aged indices from optimized-engine domains directly into Apache Iceberg tables in Amazon S3 Tables, giving you a low-cost cold tier for logs. Keep recent data searchable on the domain and query the aged data in place..."
+  },
   {
    "date_added": "2026-12-30",
    "published": "2026-12-30",
@@ -721,6 +793,15 @@
    "category": "Agentic AI",
    "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
    "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone"
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-18",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "source": "Google Research",
+   "category": "Research",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+   "summary": "Machine Intelligence"
   },
   {
    "date_added": "2026-12-26",
@@ -1549,6 +1630,15 @@
    "category": "Data",
    "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
    "summary": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and..."
+  },
+  {
+   "date_added": "2026-12-31",
+   "published": "2026-12-09",
+   "title": "How much water and electricity does AI use?",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
   },
   {
    "date_added": "2026-12-30",
