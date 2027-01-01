@@ -1,7 +1,25 @@
 {
- "generated": "2026-12-31T19:24:42Z",
- "count": 330,
+ "generated": "2027-01-01T19:20:58Z",
+ "count": 340,
  "articles": [
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-12-31",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each..."
+  },
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-12-31",
+   "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Engineering",
+   "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for..."
+  },
   {
    "date_added": "2026-12-31",
    "published": "2026-12-31",
@@ -55,6 +73,24 @@
    "category": "Architecture",
    "url": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery",
    "summary": "Open-weight AI models in software delivery"
+  },
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-12-30",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "source": "AWS Machine Learning",
+   "category": "AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked..."
+  },
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-12-30",
+   "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+   "source": "InfoQ — AI, ML & Data",
+   "category": "Data Engineering",
+   "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "summary": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering..."
   },
   {
    "date_added": "2026-12-31",
@@ -795,6 +831,33 @@
    "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone"
   },
   {
+   "date_added": "2027-01-01",
+   "published": "2026-12-18",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "source": "Google Research",
+   "category": "Research",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "summary": "Health & Bioscience"
+  },
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-12-18",
+   "title": "Harnessing the cache to make your favorite AI faster",
+   "source": "Stack Overflow Blog",
+   "category": "Agentic AI",
+   "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
+   "summary": "In this two part episode, Ryan chats with Joe Gershenson, head of agentic systems at OpenAI, and Matthew Ferrari and Philippe Tillet, members of the technical staff on the OpenAI inference team, about preserving prompt cache immutability and code mode in..."
+  },
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-12-18",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "source": "OpenAI",
+   "category": "AI",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+  },
+  {
    "date_added": "2026-12-31",
    "published": "2026-12-18",
    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -1425,6 +1488,15 @@
    "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful..."
   },
   {
+   "date_added": "2027-01-01",
+   "published": "2026-12-11",
+   "title": "The AI Advantage Starts With a Business Question",
+   "source": "Snowflake",
+   "category": "Data",
+   "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-advantage-starts-business-question",
+   "summary": "Where should your AI strategy start? Snowflake Field CTO Anestis Pontikakis explains why the business plan comes first and what to prove in 90 days."
+  },
+  {
    "date_added": "2026-12-28",
    "published": "2026-12-11",
    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
@@ -1630,6 +1702,15 @@
    "category": "Data",
    "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
    "summary": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and..."
+  },
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-12-09",
+   "title": "Designing deep-learning models that require less memory and power when deployed",
+   "source": "MIT News — AI",
+   "category": "Research",
+   "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+   "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks."
   },
   {
    "date_added": "2026-12-31",
@@ -2161,6 +2242,15 @@
    "category": "Agentic AI",
    "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
    "summary": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparameter..."
+  },
+  {
+   "date_added": "2027-01-01",
+   "published": "2026-11-25",
+   "title": "Building Code Argus: From hackathon idea to agentic DevSecOps",
+   "source": "Thoughtworks",
+   "category": "Agentic AI",
+   "url": "https://www.thoughtworks.com/insights/blog/generative-ai/building-code-argus-hackathon-to-agentic-devsecops",
+   "summary": "Building Code Argus: From hackathon idea to agentic DevSecOps"
   },
   {
    "date_added": "2026-12-04",
